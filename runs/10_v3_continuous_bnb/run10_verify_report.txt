@@ -1,0 +1,13 @@
+================================================================================
+P59 v3.0 (Run10) — verify_run10.py Exact Rational Audit (stdlib Fraction only)
+================================================================================
+[PASS] CGR-16-v3  | N=16, sum(T)=16, min_d2=0.064720 >= d_min^2=0.062500
+[PASS] CGR-16-v3  BnB Replay (Hard F=5 ) | leaves=616 (SEP=364, OUT=252), vol4=17/2==17/2
+[PASS] CGR-16-v3  BnB Replay (Soft F=30) | leaves=847 (SEP=487, OUT=360), vol4=17/2==17/2
+[PASS] CGR-36-v3  | N=36, sum(T)=36, min_d2=0.064794 >= d_min^2=0.062500
+[PASS] CGR-36-v3  BnB Replay (Hard F=5 ) | leaves=433 (SEP=254, OUT=179), vol4=17/2==17/2
+[PASS] CGR-36-v3  BnB Replay (Soft F=30) | leaves=634 (SEP=373, OUT=261), vol4=17/2==17/2
+
+OVERALL RUN10 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+================================================================================
