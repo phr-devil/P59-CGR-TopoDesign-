@@ -22,7 +22,8 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Internal workflow logs (never track on GitHub)
+# Internal workflow logs & collaborator handoff docs (never track on GitHub)
 HANDOFF.md
 KNOWLEDGE.md
 RUNS.tsv
+docs_handoff/
