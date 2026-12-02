@@ -1,0 +1,8 @@
+# Minimal dependencies for Tier 2 full recomputation (3D FEM, CGR-TopoDesign optimization, and figure export).
+# Note: Tier 1 exact rational verification (`python verify_all.py`) uses strictly Python stdlib
+# and requires ZERO third-party packages.
+
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-fem>=9.0.0
+matplotlib>=3.7.0
