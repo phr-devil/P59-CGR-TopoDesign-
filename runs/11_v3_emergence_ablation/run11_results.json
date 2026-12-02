@@ -1,0 +1,2016 @@
+{
+  "contract": "P59_v3.0_Run11_EmergenceAblation",
+  "timestamp": "2026-12-02T16:31:36",
+  "elapsed_s": 320.032,
+  "d_min": "1/4",
+  "r_sens": "1/20",
+  "hotspot_center": [
+    0.4,
+    0.3
+  ],
+  "seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105
+  ],
+  "sens_quadrature": [
+    [
+      "0",
+      "0",
+      "11/60"
+    ],
+    [
+      "1/2",
+      "0",
+      "1/10"
+    ],
+    [
+      "-1/2",
+      "0",
+      "1/10"
+    ],
+    [
+      "0",
+      "1/2",
+      "1/10"
+    ],
+    [
+      "0",
+      "-1/2",
+      "1/10"
+    ],
+    [
+      "3/5",
+      "3/5",
+      "5/48"
+    ],
+    [
+      "-3/5",
+      "3/5",
+      "5/48"
+    ],
+    [
+      "3/5",
+      "-3/5",
+      "5/48"
+    ],
+    [
+      "-3/5",
+      "-3/5",
+      "5/48"
+    ]
+  ],
+  "scales": {
+    "N=16": {
+      "Uniform-Task": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 1.4635,
+            "std": 0.1984
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 0.5847,
+            "std": 0.0
+          },
+          "dynamic_range": {
+            "mean": 2.0604,
+            "std": 0.4535
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.0009,
+            "std": 0.0018
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.6667,
+            "std": 0.0
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "representative_config": {
+          "name": "Uniform-Task-N16-s1101",
+          "n_sensors": 16,
+          "coords": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "-143/706",
+              "-91/115"
+            ],
+            [
+              "75/263",
+              "-845/982"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-629/923",
+              "-142/711"
+            ],
+            [
+              "-122/609",
+              "-199/996"
+            ],
+            [
+              "1/5",
+              "-200/883"
+            ],
+            [
+              "776/933",
+              "-165/607"
+            ],
+            [
+              "-69/86",
+              "302/995"
+            ],
+            [
+              "-200/999",
+              "1/5"
+            ],
+            [
+              "57/238",
+              "1/5"
+            ],
+            [
+              "742/961",
+              "71/356"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-1/5",
+              "185/249"
+            ],
+            [
+              "199/996",
+              "733/902"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "thresholds": [
+            "137/100",
+            "21/25",
+            "41/50",
+            "36/25",
+            "89/100",
+            "93/100",
+            "93/100",
+            "83/100",
+            "17/20",
+            "93/100",
+            "47/50",
+            "17/20",
+            "73/50",
+            "43/50",
+            "83/100",
+            "123/100"
+          ],
+          "budget": "16"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.399799,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.584708,
+            "dynamic_range": 1.780488,
+            "dynamic_range_q": "73/41",
+            "n_SA1": 4,
+            "n_RA1": 0,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.400023,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.584708,
+            "dynamic_range": 1.759036,
+            "dynamic_range_q": "146/83",
+            "n_SA1": 4,
+            "n_RA1": 0,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.4,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.584708,
+            "dynamic_range": 1.939759,
+            "dynamic_range_q": "161/83",
+            "n_SA1": 3,
+            "n_RA1": 0,
+            "bnb_hard_F5_unresolved_rate": 0.004566,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.254121,
+            "rho_core_over_periph": 1.860436,
+            "rho_hotspot_over_outside": 0.584708,
+            "dynamic_range": 2.958333,
+            "dynamic_range_q": "71/24",
+            "n_SA1": 2,
+            "n_RA1": 5,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.375888,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.584708,
+            "dynamic_range": 1.864198,
+            "dynamic_range_q": "151/81",
+            "n_SA1": 3,
+            "n_RA1": 0,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          }
+        ]
+      },
+      "Center-Weighted": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 1.2804,
+            "std": 0.1679
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 0.9445,
+            "std": 0.0
+          },
+          "dynamic_range": {
+            "mean": 5.9379,
+            "std": 0.4196
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.1332,
+            "std": 0.0997
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.6556,
+            "std": 0.0091
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 0.8481,
+            "std": 0.0139
+          }
+        },
+        "representative_config": {
+          "name": "Center-Weighted-N16-s1101",
+          "n_sensors": 16,
+          "coords": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "21/985",
+              "-1"
+            ],
+            [
+              "182/659",
+              "-578/585"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-394/465",
+              "-6/419"
+            ],
+            [
+              "-66/719",
+              "-91/943"
+            ],
+            [
+              "127/802",
+              "-5/176"
+            ],
+            [
+              "1",
+              "-105/859"
+            ],
+            [
+              "-697/822",
+              "64/265"
+            ],
+            [
+              "-25/999",
+              "23/153"
+            ],
+            [
+              "175/792",
+              "59/268"
+            ],
+            [
+              "817/894",
+              "1/8"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-183/836",
+              "457/510"
+            ],
+            [
+              "208/681",
+              "928/955"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "thresholds": [
+            "79/50",
+            "3/5",
+            "3/5",
+            "159/100",
+            "3/5",
+            "49/50",
+            "1",
+            "3/5",
+            "3/5",
+            "1",
+            "19/20",
+            "3/5",
+            "323/100",
+            "3/5",
+            "3/5",
+            "87/100"
+          ],
+          "budget": "16"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.255137,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.944529,
+            "dynamic_range": 5.383333,
+            "dynamic_range_q": "323/60",
+            "n_SA1": 3,
+            "n_RA1": 8,
+            "bnb_hard_F5_unresolved_rate": 0.052521,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.648148,
+            "tpd_Ftotal_1p0": 0.851852
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.255383,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.944529,
+            "dynamic_range": 6.3,
+            "dynamic_range_q": "63/10",
+            "n_SA1": 3,
+            "n_RA1": 9,
+            "bnb_hard_F5_unresolved_rate": 0.128874,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.833333
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.254639,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.944529,
+            "dynamic_range": 5.983333,
+            "dynamic_range_q": "359/60",
+            "n_SA1": 2,
+            "n_RA1": 8,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.648148,
+            "tpd_Ftotal_1p0": 0.851852
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.266808,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.944529,
+            "dynamic_range": 6.474576,
+            "dynamic_range_q": "382/59",
+            "n_SA1": 2,
+            "n_RA1": 9,
+            "bnb_hard_F5_unresolved_rate": 0.270508,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.648148,
+            "tpd_Ftotal_1p0": 0.833333
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.254039,
+            "rho_core_over_periph": 0.944529,
+            "rho_hotspot_over_outside": 0.944529,
+            "dynamic_range": 5.548387,
+            "dynamic_range_q": "172/31",
+            "n_SA1": 3,
+            "n_RA1": 9,
+            "bnb_hard_F5_unresolved_rate": 0.21419,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.87037
+          }
+        ]
+      },
+      "Off-Center-Hotspot": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 0.5223,
+            "std": 0.1247
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 1.4635,
+            "std": 0.1984
+          },
+          "dynamic_range": {
+            "mean": 6.1992,
+            "std": 0.5309
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.0843,
+            "std": 0.1134
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.004,
+            "std": 0.0049
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.637,
+            "std": 0.0381
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 0.7815,
+            "std": 0.0181
+          }
+        },
+        "representative_config": {
+          "name": "Off-Center-Hotspot-N16-s1101",
+          "n_sensors": 16,
+          "coords": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "277/892",
+              "-606/611"
+            ],
+            [
+              "295/508",
+              "-923/928"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-663/814",
+              "152/849"
+            ],
+            [
+              "427/958",
+              "-689/893"
+            ],
+            [
+              "350/723",
+              "63/292"
+            ],
+            [
+              "1",
+              "-13/465"
+            ],
+            [
+              "-471/791",
+              "221/710"
+            ],
+            [
+              "95/379",
+              "69/629"
+            ],
+            [
+              "131/475",
+              "127/348"
+            ],
+            [
+              "445/763",
+              "49/107"
+            ],
+            [
+              "-727/754",
+              "1"
+            ],
+            [
+              "54/577",
+              "725/726"
+            ],
+            [
+              "292/905",
+              "197/285"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "thresholds": [
+            "143/100",
+            "59/100",
+            "59/100",
+            "7/10",
+            "59/100",
+            "61/100",
+            "99/100",
+            "71/100",
+            "59/100",
+            "49/50",
+            "99/100",
+            "97/100",
+            "89/25",
+            "59/100",
+            "43/50",
+            "5/4"
+          ],
+          "budget": "16"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.255866,
+            "rho_core_over_periph": 0.584708,
+            "rho_hotspot_over_outside": 1.860436,
+            "dynamic_range": 6.033898,
+            "dynamic_range_q": "356/59",
+            "n_SA1": 3,
+            "n_RA1": 8,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.759259
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.254455,
+            "rho_core_over_periph": 0.584708,
+            "rho_hotspot_over_outside": 1.364319,
+            "dynamic_range": 6.6,
+            "dynamic_range_q": "33/5",
+            "n_SA1": 2,
+            "n_RA1": 9,
+            "bnb_hard_F5_unresolved_rate": 0.12091,
+            "bnb_soft_F30_unresolved_rate": 0.009722,
+            "tpd_Ftotal_0p5": 0.685185,
+            "tpd_Ftotal_1p0": 0.796296
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.256075,
+            "rho_core_over_periph": 0.272864,
+            "rho_hotspot_over_outside": 1.364319,
+            "dynamic_range": 5.225806,
+            "dynamic_range_q": "162/31",
+            "n_SA1": 3,
+            "n_RA1": 8,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.592593,
+            "tpd_Ftotal_1p0": 0.759259
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.255715,
+            "rho_core_over_periph": 0.584708,
+            "rho_hotspot_over_outside": 1.364319,
+            "dynamic_range": 6.539683,
+            "dynamic_range_q": "412/63",
+            "n_SA1": 2,
+            "n_RA1": 9,
+            "bnb_hard_F5_unresolved_rate": 0.29182,
+            "bnb_soft_F30_unresolved_rate": 0.01043,
+            "tpd_Ftotal_0p5": 0.648148,
+            "tpd_Ftotal_1p0": 0.796296
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.255814,
+            "rho_core_over_periph": 0.584708,
+            "rho_hotspot_over_outside": 1.364319,
+            "dynamic_range": 6.596491,
+            "dynamic_range_q": "376/57",
+            "n_SA1": 2,
+            "n_RA1": 8,
+            "bnb_hard_F5_unresolved_rate": 0.008734,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.592593,
+            "tpd_Ftotal_1p0": 0.796296
+          }
+        ]
+      },
+      "Linear-No-Sat": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 7.6948,
+            "std": 1.0694
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 2.125,
+            "std": 0.5292
+          },
+          "dynamic_range": {
+            "mean": 2.4232,
+            "std": 0.1589
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.447,
+            "std": 0.0242
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0049,
+            "std": 0.0014
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.7852,
+            "std": 0.0222
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 0.9704,
+            "std": 0.0189
+          }
+        },
+        "representative_config": {
+          "name": "Linear-No-Sat-N16-s1101",
+          "n_sensors": 16,
+          "coords": [
+            [
+              "-609/683",
+              "-795/892"
+            ],
+            [
+              "-47/872",
+              "-252/361"
+            ],
+            [
+              "115/968",
+              "-223/719"
+            ],
+            [
+              "623/815",
+              "-841/898"
+            ],
+            [
+              "-173/252",
+              "-113/939"
+            ],
+            [
+              "-67/442",
+              "-28/117"
+            ],
+            [
+              "148/945",
+              "-37/706"
+            ],
+            [
+              "286/745",
+              "-125/697"
+            ],
+            [
+              "-250/759",
+              "47/468"
+            ],
+            [
+              "-11/122",
+              "7/543"
+            ],
+            [
+              "63/701",
+              "123/631"
+            ],
+            [
+              "127/310",
+              "65/509"
+            ],
+            [
+              "-164/175",
+              "347/478"
+            ],
+            [
+              "-135/898",
+              "241/851"
+            ],
+            [
+              "58/951",
+              "187/414"
+            ],
+            [
+              "387/470",
+              "675/823"
+            ]
+          ],
+          "thresholds": [
+            "131/100",
+            "27/25",
+            "26/25",
+            "32/25",
+            "119/100",
+            "61/100",
+            "59/100",
+            "26/25",
+            "27/25",
+            "29/50",
+            "57/100",
+            "107/100",
+            "63/50",
+            "1",
+            "53/50",
+            "31/25"
+          ],
+          "budget": "16"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.25473,
+            "rho_core_over_periph": 6.821597,
+            "rho_hotspot_over_outside": 1.860436,
+            "dynamic_range": 2.298246,
+            "dynamic_range_q": "131/57",
+            "n_SA1": 4,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.453813,
+            "bnb_soft_F30_unresolved_rate": 0.00502,
+            "tpd_Ftotal_0p5": 0.796296,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.254036,
+            "rho_core_over_periph": 9.004508,
+            "rho_hotspot_over_outside": 1.860436,
+            "dynamic_range": 2.333333,
+            "dynamic_range_q": "7/3",
+            "n_SA1": 4,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.490577,
+            "bnb_soft_F30_unresolved_rate": 0.003835,
+            "tpd_Ftotal_0p5": 0.796296,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.254959,
+            "rho_core_over_periph": 9.004508,
+            "rho_hotspot_over_outside": 1.860436,
+            "dynamic_range": 2.571429,
+            "dynamic_range_q": "18/7",
+            "n_SA1": 4,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.422468,
+            "bnb_soft_F30_unresolved_rate": 0.007,
+            "tpd_Ftotal_0p5": 0.796296,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.25454,
+            "rho_core_over_periph": 6.821597,
+            "rho_hotspot_over_outside": 3.183412,
+            "dynamic_range": 2.654545,
+            "dynamic_range_q": "146/55",
+            "n_SA1": 4,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.429392,
+            "bnb_soft_F30_unresolved_rate": 0.005405,
+            "tpd_Ftotal_0p5": 0.796296,
+            "tpd_Ftotal_1p0": 0.944444
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.254005,
+            "rho_core_over_periph": 6.821597,
+            "rho_hotspot_over_outside": 1.860436,
+            "dynamic_range": 2.258621,
+            "dynamic_range_q": "131/58",
+            "n_SA1": 4,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.43854,
+            "bnb_soft_F30_unresolved_rate": 0.003061,
+            "tpd_Ftotal_0p5": 0.740741,
+            "tpd_Ftotal_1p0": 0.981481
+          }
+        ]
+      }
+    },
+    "N=36": {
+      "Uniform-Task": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 1.3502,
+            "std": 0.3867
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 0.6007,
+            "std": 0.0728
+          },
+          "dynamic_range": {
+            "mean": 5.1413,
+            "std": 1.8455
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.6667,
+            "std": 0.0
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "representative_config": {
+          "name": "Uniform-Task-N36-s1101",
+          "n_sensors": 36,
+          "coords": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "-320/677",
+              "-648/763"
+            ],
+            [
+              "-118/509",
+              "-572/747"
+            ],
+            [
+              "103/468",
+              "-511/670"
+            ],
+            [
+              "187/342",
+              "-724/767"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-764/785",
+              "-380/773"
+            ],
+            [
+              "-67/149",
+              "-295/694"
+            ],
+            [
+              "-84/433",
+              "-343/799"
+            ],
+            [
+              "200/999",
+              "-341/824"
+            ],
+            [
+              "453/991",
+              "-446/977"
+            ],
+            [
+              "1",
+              "-87/190"
+            ],
+            [
+              "-371/501",
+              "-190/877"
+            ],
+            [
+              "-144/427",
+              "-150/769"
+            ],
+            [
+              "-79/984",
+              "-122/619"
+            ],
+            [
+              "85/457",
+              "-102/647"
+            ],
+            [
+              "174/397",
+              "-200/999"
+            ],
+            [
+              "125/139",
+              "-9/71"
+            ],
+            [
+              "-460/573",
+              "94/679"
+            ],
+            [
+              "-395/868",
+              "188/967"
+            ],
+            [
+              "-131/658",
+              "164/989"
+            ],
+            [
+              "71/364",
+              "45/449"
+            ],
+            [
+              "212/485",
+              "37/198"
+            ],
+            [
+              "67/75",
+              "84/425"
+            ],
+            [
+              "-1",
+              "208/437"
+            ],
+            [
+              "-15/32",
+              "443/980"
+            ],
+            [
+              "-154/771",
+              "371/879"
+            ],
+            [
+              "192/955",
+              "335/942"
+            ],
+            [
+              "359/812",
+              "295/657"
+            ],
+            [
+              "1",
+              "418/811"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-381/739",
+              "805/912"
+            ],
+            [
+              "-172/835",
+              "643/874"
+            ],
+            [
+              "11/52",
+              "533/721"
+            ],
+            [
+              "243/374",
+              "368/373"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "thresholds": [
+            "83/50",
+            "17/20",
+            "43/50",
+            "43/50",
+            "22/25",
+            "81/50",
+            "43/50",
+            "1",
+            "24/25",
+            "24/25",
+            "99/100",
+            "22/25",
+            "43/50",
+            "24/25",
+            "24/25",
+            "47/50",
+            "24/25",
+            "17/20",
+            "17/20",
+            "24/25",
+            "47/50",
+            "19/20",
+            "24/25",
+            "43/50",
+            "87/100",
+            "99/100",
+            "24/25",
+            "24/25",
+            "99/100",
+            "87/100",
+            "163/100",
+            "43/50",
+            "87/100",
+            "87/100",
+            "87/100",
+            "183/100"
+          ],
+          "budget": "36"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.254927,
+            "rho_core_over_periph": 2.046479,
+            "rho_hotspot_over_outside": 0.660155,
+            "dynamic_range": 2.152941,
+            "dynamic_range_q": "183/85",
+            "n_SA1": 4,
+            "n_RA1": 0,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.254195,
+            "rho_core_over_periph": 0.987955,
+            "rho_hotspot_over_outside": 0.660155,
+            "dynamic_range": 4.985507,
+            "dynamic_range_q": "344/69",
+            "n_SA1": 4,
+            "n_RA1": 18,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.254028,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.660155,
+            "dynamic_range": 7.376812,
+            "dynamic_range_q": "509/69",
+            "n_SA1": 4,
+            "n_RA1": 16,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.254067,
+            "rho_core_over_periph": 0.987955,
+            "rho_hotspot_over_outside": 0.51162,
+            "dynamic_range": 4.441176,
+            "dynamic_range_q": "151/34",
+            "n_SA1": 4,
+            "n_RA1": 18,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.254085,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.51162,
+            "dynamic_range": 6.75,
+            "dynamic_range_q": "27/4",
+            "n_SA1": 4,
+            "n_RA1": 17,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          }
+        ]
+      },
+      "Center-Weighted": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 1.292,
+            "std": 0.1988
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 0.7913,
+            "std": 0.1606
+          },
+          "dynamic_range": {
+            "mean": 7.3343,
+            "std": 2.1524
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.0144,
+            "std": 0.0288
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.6889,
+            "std": 0.0181
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 0.9444,
+            "std": 0.0166
+          }
+        },
+        "representative_config": {
+          "name": "Center-Weighted-N36-s1101",
+          "n_sensors": 36,
+          "coords": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "-535/953",
+              "-1"
+            ],
+            [
+              "-53/715",
+              "-755/758"
+            ],
+            [
+              "51/224",
+              "-304/305"
+            ],
+            [
+              "32/55",
+              "-1"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-1",
+              "-9/19"
+            ],
+            [
+              "-257/686",
+              "-278/909"
+            ],
+            [
+              "-99/752",
+              "-79/507"
+            ],
+            [
+              "-58/659",
+              "-620/973"
+            ],
+            [
+              "115/662",
+              "-59/95"
+            ],
+            [
+              "1",
+              "-187/615"
+            ],
+            [
+              "-612/613",
+              "-83/999"
+            ],
+            [
+              "-122/375",
+              "3/127"
+            ],
+            [
+              "-49/660",
+              "116/961"
+            ],
+            [
+              "118/695",
+              "-229/874"
+            ],
+            [
+              "205/549",
+              "-29/289"
+            ],
+            [
+              "725/727",
+              "-34/685"
+            ],
+            [
+              "-667/668",
+              "155/839"
+            ],
+            [
+              "-64/91",
+              "-29/623"
+            ],
+            [
+              "-178/757",
+              "107/318"
+            ],
+            [
+              "139/746",
+              "91/1000"
+            ],
+            [
+              "171/368",
+              "205/719"
+            ],
+            [
+              "545/546",
+              "193/919"
+            ],
+            [
+              "-1",
+              "206/443"
+            ],
+            [
+              "-230/417",
+              "188/915"
+            ],
+            [
+              "7/951",
+              "695/968"
+            ],
+            [
+              "221/994",
+              "251/693"
+            ],
+            [
+              "598/825",
+              "326/509"
+            ],
+            [
+              "1",
+              "107/221"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-359/581",
+              "1"
+            ],
+            [
+              "-29/508",
+              "371/373"
+            ],
+            [
+              "187/925",
+              "779/870"
+            ],
+            [
+              "132/185",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "thresholds": [
+            "263/100",
+            "7/10",
+            "17/25",
+            "17/25",
+            "7/10",
+            "151/100",
+            "71/100",
+            "17/25",
+            "97/100",
+            "83/100",
+            "3/4",
+            "71/100",
+            "69/100",
+            "19/20",
+            "49/50",
+            "97/100",
+            "49/50",
+            "69/100",
+            "69/100",
+            "83/100",
+            "19/20",
+            "19/20",
+            "9/10",
+            "7/10",
+            "71/100",
+            "39/50",
+            "22/25",
+            "23/25",
+            "17/25",
+            "18/25",
+            "62/25",
+            "71/100",
+            "17/25",
+            "17/25",
+            "18/25",
+            "421/100"
+          ],
+          "budget": "36"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.254301,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.660155,
+            "dynamic_range": 6.191176,
+            "dynamic_range_q": "421/68",
+            "n_SA1": 4,
+            "n_RA1": 20,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.703704,
+            "tpd_Ftotal_1p0": 0.944444
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.254035,
+            "rho_core_over_periph": 1.169417,
+            "rho_hotspot_over_outside": 0.660155,
+            "dynamic_range": 4.880597,
+            "dynamic_range_q": "327/67",
+            "n_SA1": 4,
+            "n_RA1": 23,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.255018,
+            "rho_core_over_periph": 0.987955,
+            "rho_hotspot_over_outside": 0.987955,
+            "dynamic_range": 10.835821,
+            "dynamic_range_q": "726/67",
+            "n_SA1": 3,
+            "n_RA1": 21,
+            "bnb_hard_F5_unresolved_rate": 0.07197,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.703704,
+            "tpd_Ftotal_1p0": 0.925926
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.254059,
+            "rho_core_over_periph": 1.574215,
+            "rho_hotspot_over_outside": 0.987955,
+            "dynamic_range": 6.045455,
+            "dynamic_range_q": "133/22",
+            "n_SA1": 4,
+            "n_RA1": 22,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.253998,
+            "rho_core_over_periph": 1.364319,
+            "rho_hotspot_over_outside": 0.660155,
+            "dynamic_range": 8.71831,
+            "dynamic_range_q": "619/71",
+            "n_SA1": 4,
+            "n_RA1": 23,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.703704,
+            "tpd_Ftotal_1p0": 0.925926
+          }
+        ]
+      },
+      "Off-Center-Hotspot": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 0.5134,
+            "std": 0.0911
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 1.2255,
+            "std": 0.3182
+          },
+          "dynamic_range": {
+            "mean": 7.3782,
+            "std": 1.7081
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.0017,
+            "std": 0.0034
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.7074,
+            "std": 0.0139
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 0.8667,
+            "std": 0.0216
+          }
+        },
+        "representative_config": {
+          "name": "Off-Center-Hotspot-N36-s1101",
+          "n_sensors": 36,
+          "coords": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "-702/997",
+              "-1"
+            ],
+            [
+              "-11/630",
+              "-1"
+            ],
+            [
+              "197/458",
+              "-718/719"
+            ],
+            [
+              "505/679",
+              "-1"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-1",
+              "-664/935"
+            ],
+            [
+              "-403/563",
+              "-481/729"
+            ],
+            [
+              "103/610",
+              "-385/479"
+            ],
+            [
+              "49/138",
+              "-385/948"
+            ],
+            [
+              "59/93",
+              "-261/674"
+            ],
+            [
+              "1",
+              "-226/321"
+            ],
+            [
+              "-1",
+              "-37/837"
+            ],
+            [
+              "-308/387",
+              "29/230"
+            ],
+            [
+              "5/104",
+              "40/999"
+            ],
+            [
+              "35/103",
+              "17/605"
+            ],
+            [
+              "611/977",
+              "12/385"
+            ],
+            [
+              "1",
+              "317/980"
+            ],
+            [
+              "-1",
+              "278/975"
+            ],
+            [
+              "-115/201",
+              "173/643"
+            ],
+            [
+              "-2/197",
+              "304/769"
+            ],
+            [
+              "89/405",
+              "85/298"
+            ],
+            [
+              "281/592",
+              "206/809"
+            ],
+            [
+              "741/992",
+              "259/969"
+            ],
+            [
+              "-1",
+              "517/820"
+            ],
+            [
+              "-745/971",
+              "473/966"
+            ],
+            [
+              "32/249",
+              "267/439"
+            ],
+            [
+              "369/992",
+              "412/831"
+            ],
+            [
+              "580/921",
+              "122/239"
+            ],
+            [
+              "436/477",
+              "447/793"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-493/820",
+              "1"
+            ],
+            [
+              "111/358",
+              "1"
+            ],
+            [
+              "257/754",
+              "703/940"
+            ],
+            [
+              "36/65",
+              "839/915"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "thresholds": [
+            "23/10",
+            "19/25",
+            "3/4",
+            "3/4",
+            "77/100",
+            "8/5",
+            "77/100",
+            "3/4",
+            "73/100",
+            "18/25",
+            "73/100",
+            "39/50",
+            "19/25",
+            "37/50",
+            "87/100",
+            "97/100",
+            "47/50",
+            "79/100",
+            "3/4",
+            "73/100",
+            "91/100",
+            "97/100",
+            "99/100",
+            "47/50",
+            "77/100",
+            "73/100",
+            "24/25",
+            "1",
+            "49/50",
+            "3/4",
+            "56/25",
+            "77/100",
+            "3/4",
+            "91/100",
+            "37/50",
+            "363/100"
+          ],
+          "budget": "36"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.253999,
+            "rho_core_over_periph": 0.51162,
+            "rho_hotspot_over_outside": 1.800902,
+            "dynamic_range": 5.041667,
+            "dynamic_range_q": "121/24",
+            "n_SA1": 4,
+            "n_RA1": 21,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.703704,
+            "tpd_Ftotal_1p0": 0.907407
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.254004,
+            "rho_core_over_periph": 0.51162,
+            "rho_hotspot_over_outside": 0.818592,
+            "dynamic_range": 7.318182,
+            "dynamic_range_q": "161/22",
+            "n_SA1": 4,
+            "n_RA1": 25,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.722222,
+            "tpd_Ftotal_1p0": 0.851852
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.254552,
+            "rho_core_over_periph": 0.51162,
+            "rho_hotspot_over_outside": 1.169417,
+            "dynamic_range": 9.728571,
+            "dynamic_range_q": "681/70",
+            "n_SA1": 4,
+            "n_RA1": 23,
+            "bnb_hard_F5_unresolved_rate": 0.008565,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.703704,
+            "tpd_Ftotal_1p0": 0.851852
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.254559,
+            "rho_core_over_periph": 0.372087,
+            "rho_hotspot_over_outside": 1.169417,
+            "dynamic_range": 6.059701,
+            "dynamic_range_q": "406/67",
+            "n_SA1": 4,
+            "n_RA1": 24,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.722222,
+            "tpd_Ftotal_1p0": 0.851852
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.253904,
+            "rho_core_over_periph": 0.660155,
+            "rho_hotspot_over_outside": 1.169417,
+            "dynamic_range": 8.742857,
+            "dynamic_range_q": "306/35",
+            "n_SA1": 4,
+            "n_RA1": 23,
+            "bnb_hard_F5_unresolved_rate": 0.0,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.685185,
+            "tpd_Ftotal_1p0": 0.87037
+          }
+        ]
+      },
+      "Linear-No-Sat": {
+        "summary_mean_std": {
+          "rho_core_over_periph": {
+            "mean": 2.0465,
+            "std": 0.0
+          },
+          "rho_hotspot_over_outside": {
+            "mean": 1.0968,
+            "std": 0.0889
+          },
+          "dynamic_range": {
+            "mean": 1.5528,
+            "std": 0.0366
+          },
+          "bnb_hard_F5_unresolved_rate": {
+            "mean": 0.4897,
+            "std": 0.0114
+          },
+          "bnb_soft_F30_unresolved_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "tpd_Ftotal_0p5": {
+            "mean": 0.6667,
+            "std": 0.0
+          },
+          "tpd_Ftotal_1p0": {
+            "mean": 0.9704,
+            "std": 0.0148
+          }
+        },
+        "representative_config": {
+          "name": "Linear-No-Sat-N36-s1101",
+          "n_sensors": 36,
+          "coords": [
+            [
+              "-65/67",
+              "-529/539"
+            ],
+            [
+              "-15/34",
+              "-782/803"
+            ],
+            [
+              "-87/872",
+              "-427/480"
+            ],
+            [
+              "113/693",
+              "-877/996"
+            ],
+            [
+              "205/469",
+              "-295/306"
+            ],
+            [
+              "903/940",
+              "-949/973"
+            ],
+            [
+              "-251/257",
+              "-463/969"
+            ],
+            [
+              "-114/281",
+              "-381/989"
+            ],
+            [
+              "-139/935",
+              "-210/571"
+            ],
+            [
+              "100/841",
+              "-177/542"
+            ],
+            [
+              "41/109",
+              "-43/113"
+            ],
+            [
+              "861/890",
+              "-39/92"
+            ],
+            [
+              "-655/762",
+              "-105/913"
+            ],
+            [
+              "-87/242",
+              "-13/106"
+            ],
+            [
+              "-65/632",
+              "-59/557"
+            ],
+            [
+              "61/412",
+              "-7/108"
+            ],
+            [
+              "337/850",
+              "-118/975"
+            ],
+            [
+              "759/890",
+              "-23/244"
+            ],
+            [
+              "-865/998",
+              "115/781"
+            ],
+            [
+              "-209/635",
+              "82/581"
+            ],
+            [
+              "-59/787",
+              "97/639"
+            ],
+            [
+              "164/927",
+              "187/997"
+            ],
+            [
+              "3/7",
+              "128/961"
+            ],
+            [
+              "746/917",
+              "51/316"
+            ],
+            [
+              "-853/873",
+              "286/645"
+            ],
+            [
+              "-29/68",
+              "339/869"
+            ],
+            [
+              "-2/13",
+              "381/965"
+            ],
+            [
+              "43/410",
+              "397/907"
+            ],
+            [
+              "224/627",
+              "201/529"
+            ],
+            [
+              "909/950",
+              "429/994"
+            ],
+            [
+              "-248/251",
+              "364/379"
+            ],
+            [
+              "-459/971",
+              "425/438"
+            ],
+            [
+              "-83/758",
+              "814/949"
+            ],
+            [
+              "83/571",
+              "191/230"
+            ],
+            [
+              "197/429",
+              "163/169"
+            ],
+            [
+              "421/438",
+              "568/587"
+            ]
+          ],
+          "thresholds": [
+            "27/25",
+            "21/20",
+            "26/25",
+            "21/20",
+            "11/10",
+            "11/10",
+            "53/50",
+            "21/20",
+            "1",
+            "49/50",
+            "53/50",
+            "27/25",
+            "26/25",
+            "99/100",
+            "39/50",
+            "73/100",
+            "93/100",
+            "103/100",
+            "51/50",
+            "1",
+            "37/50",
+            "7/10",
+            "91/100",
+            "26/25",
+            "27/25",
+            "103/100",
+            "19/20",
+            "91/100",
+            "26/25",
+            "21/20",
+            "109/100",
+            "27/25",
+            "26/25",
+            "26/25",
+            "107/100",
+            "53/50"
+          ],
+          "budget": "36"
+        },
+        "seeds": [
+          {
+            "seed": 1101,
+            "actual_min_spacing": 0.254022,
+            "rho_core_over_periph": 2.046479,
+            "rho_hotspot_over_outside": 1.169417,
+            "dynamic_range": 1.571429,
+            "dynamic_range_q": "11/7",
+            "n_SA1": 0,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.490414,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1102,
+            "actual_min_spacing": 0.254037,
+            "rho_core_over_periph": 2.046479,
+            "rho_hotspot_over_outside": 1.169417,
+            "dynamic_range": 1.571429,
+            "dynamic_range_q": "11/7",
+            "n_SA1": 0,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.51147,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1103,
+            "actual_min_spacing": 0.25401,
+            "rho_core_over_periph": 2.046479,
+            "rho_hotspot_over_outside": 0.987955,
+            "dynamic_range": 1.6,
+            "dynamic_range_q": "8/5",
+            "n_SA1": 0,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.484451,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.962963
+          },
+          {
+            "seed": 1104,
+            "actual_min_spacing": 0.253995,
+            "rho_core_over_periph": 2.046479,
+            "rho_hotspot_over_outside": 0.987955,
+            "dynamic_range": 1.5,
+            "dynamic_range_q": "3/2",
+            "n_SA1": 0,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.480179,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 1.0
+          },
+          {
+            "seed": 1105,
+            "actual_min_spacing": 0.25408,
+            "rho_core_over_periph": 2.046479,
+            "rho_hotspot_over_outside": 1.169417,
+            "dynamic_range": 1.521127,
+            "dynamic_range_q": "108/71",
+            "n_SA1": 0,
+            "n_RA1": 4,
+            "bnb_hard_F5_unresolved_rate": 0.481852,
+            "bnb_soft_F30_unresolved_rate": 0.0,
+            "tpd_Ftotal_0p5": 0.666667,
+            "tpd_Ftotal_1p0": 0.962963
+          }
+        ]
+      }
+    }
+  },
+  "exact_verified": false
+}

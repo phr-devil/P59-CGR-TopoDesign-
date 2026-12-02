@@ -1,0 +1,143 @@
+{
+  "project": "P59 v3.0 — Physical Saturation Limits, Continuous BnB & Prior-Free Tactile Co-Design",
+  "contract": "P59_v3.0_FREEZE (Run09-Run12 + THEORY_FREEZE_v3.0)",
+  "generated_at": "2026-12-02T16:32:04",
+  "total_frozen_files": 27,
+  "files": [
+    {
+      "path": "theory/THEORY_FREEZE_v3.0.md",
+      "bytes": 13759,
+      "sha256": "309b39f78efc8b030601e3a764c1802661df13bea9840eeedd3b8a7658b017b8"
+    },
+    {
+      "path": "runs/09_v3_fem_physics/study_run09.py",
+      "bytes": 27128,
+      "sha256": "41f822daaabd4c5850056c5e700c81c53d9336af90c3d08a112affa15178cf14"
+    },
+    {
+      "path": "runs/09_v3_fem_physics/verify_run09.py",
+      "bytes": 6501,
+      "sha256": "6de77e8411f50f01ad2abd4483f4490b534f213997b9499aa9cfc30373f328d4"
+    },
+    {
+      "path": "runs/09_v3_fem_physics/run09_results.json",
+      "bytes": 49008,
+      "sha256": "c2e315006a6a1b55186c32969002c3a054293ccb45ed9e308187f6782398ca90"
+    },
+    {
+      "path": "runs/09_v3_fem_physics/run09_verify_report.txt",
+      "bytes": 834,
+      "sha256": "1cfea30070a34fd7e58d71c13c2ce27c0215e32266da601b7d49bb4fc1574dc3"
+    },
+    {
+      "path": "runs/10_v3_continuous_bnb/study_run10.py",
+      "bytes": 31268,
+      "sha256": "645c102985f2f9df6279dacc515e16a68a8cdc438b23e475538b09307ad5c0c7"
+    },
+    {
+      "path": "runs/10_v3_continuous_bnb/verify_run10.py",
+      "bytes": 7927,
+      "sha256": "9f74c398fdbc3e1650d2308c75d2849dab6199bc15ff987385c50d129d9a5092"
+    },
+    {
+      "path": "runs/10_v3_continuous_bnb/run10_results.json",
+      "bytes": 670028,
+      "sha256": "75e5177bc3260304f4781ab999f852d8673b0db71b00376a6aaa5a073a40caa2"
+    },
+    {
+      "path": "runs/10_v3_continuous_bnb/run10_verify_report.txt",
+      "bytes": 959,
+      "sha256": "dd56aeb5ba702c2f1db3b5400b5821ce350b5ddb26ea0bb23f49d1502535126e"
+    },
+    {
+      "path": "runs/11_v3_emergence_ablation/study_run11.py",
+      "bytes": 15816,
+      "sha256": "d82c5e0f9a88f265860f3eaae53e768fe5bd7731c9cb4cd07081479b3c78c04d"
+    },
+    {
+      "path": "runs/11_v3_emergence_ablation/verify_run11.py",
+      "bytes": 4659,
+      "sha256": "e9092b12503784e72dcdb3acfdc6c7428202eb280a22c33fa05ba1f556179e64"
+    },
+    {
+      "path": "runs/11_v3_emergence_ablation/run11_results.json",
+      "bytes": 51149,
+      "sha256": "7d624fc497eb60ae485a00969793efb10780b32a77d13ac7b34dbbff14221b13"
+    },
+    {
+      "path": "runs/11_v3_emergence_ablation/run11_verify_report.txt",
+      "bytes": 1351,
+      "sha256": "a43c31d5ecd06776bb1399c20b367c89bd9681516d7d7f81bbf7dde7a1888847"
+    },
+    {
+      "path": "runs/12_v3_strong_baselines/study_run12.py",
+      "bytes": 17322,
+      "sha256": "072f58bac4ab3ad416b67fff0bb781352e853910ed60dc25341964876f76dca3"
+    },
+    {
+      "path": "runs/12_v3_strong_baselines/verify_run12.py",
+      "bytes": 5691,
+      "sha256": "08eecbafe876d65ce7f6b3b164e7db119a3474e5b8b53b30707bf06b650ed292"
+    },
+    {
+      "path": "runs/12_v3_strong_baselines/run12_results.json",
+      "bytes": 16691,
+      "sha256": "a7403933d540e5fb2b05e0364d14444e87ede72cb16b5ff8a1a380b529609c8c"
+    },
+    {
+      "path": "runs/12_v3_strong_baselines/run12_verify_report.txt",
+      "bytes": 1136,
+      "sha256": "b89fc4ff3f49ae5ab684d287cfb940fa0c12ab5874d9dedc15b1756a943ef501"
+    },
+    {
+      "path": "artifacts/figures_v3/fig1_v3_theory_and_tight_cert.pdf",
+      "bytes": 49180,
+      "sha256": "3571e798d9db32cb32641f801b0b077a6b73c2a0600fc437dc0ba2aebbe79ca7"
+    },
+    {
+      "path": "artifacts/figures_v3/fig1_v3_theory_and_tight_cert.png",
+      "bytes": 328432,
+      "sha256": "2507a8a16c6b106f541d963146f1d488fc349d04b4fdb83e1298d853b563ff0a"
+    },
+    {
+      "path": "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.pdf",
+      "bytes": 42562,
+      "sha256": "f92847e0aaaf53f698d791c3f772c217d048139914f5ac9a5722c5e51ee6534d"
+    },
+    {
+      "path": "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.png",
+      "bytes": 394327,
+      "sha256": "e1321646719d8af70a7ce0182fd2aad55d61ca37fc8e54c2e7c19fa611810289"
+    },
+    {
+      "path": "artifacts/figures_v3/fig3_v3_bnb_continuous_cert.pdf",
+      "bytes": 36752,
+      "sha256": "f827a717180c87767b2136287ee18878da215b134617f76330cfde67378901e0"
+    },
+    {
+      "path": "artifacts/figures_v3/fig3_v3_bnb_continuous_cert.png",
+      "bytes": 230736,
+      "sha256": "139927926405ca3af8b21bb2b58d98b481e750cd7ba95f2e2fa5d66d7ab785ba"
+    },
+    {
+      "path": "artifacts/figures_v3/fig4_v3_emergence_deprioritized.pdf",
+      "bytes": 37118,
+      "sha256": "4056f9c83572e4b477113c5701a3438520bd33b9b420edd0edd1f080951850aa"
+    },
+    {
+      "path": "artifacts/figures_v3/fig4_v3_emergence_deprioritized.png",
+      "bytes": 227359,
+      "sha256": "7bb2a2f49d76119926325d5d18556595d08d04a69fa76a2d67018c32d63a8a35"
+    },
+    {
+      "path": "artifacts/figures_v3/fig5_v3_strong_baselines_matrix.pdf",
+      "bytes": 36704,
+      "sha256": "91add684b83a380dd7acab0259d0ecf6ccc8fe4a598ed3a01bacfc9326de0e18"
+    },
+    {
+      "path": "artifacts/figures_v3/fig5_v3_strong_baselines_matrix.png",
+      "bytes": 242276,
+      "sha256": "95e45ec0b2d3fa1c3ca7aa9516fac37d7b52232daf6a77c8a2157b8a2588e305"
+    }
+  ]
+}

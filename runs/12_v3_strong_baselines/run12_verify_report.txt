@@ -1,0 +1,15 @@
+================================================================================
+P59 v3.0 (Run12) — verify_run12.py Exact Rational Audit (stdlib Fraction only)
+================================================================================
+[PASS] CGR-16-v3        | sum(T)=16, min_d2=0.0647>=0.0625 | worst_linf=0.0703 (SEP)
+[PASS] Sat-Aware-Dopt   | sum(T)=16, min_d2=0.0655>=0.0625 | worst_linf=0.1362 (SEP)
+[PASS] Robust-Eopt      | sum(T)=16, min_d2=0.4444>=0.0625 | worst_linf=0.0000 (COL)
+[PASS] Direct-Maximin   | sum(T)=16, min_d2=0.0665>=0.0625 | worst_linf=0.1688 (SEP)
+[PASS] Grid+Opt-T       | sum(T)=16, min_d2=0.4444>=0.0625 | worst_linf=0.1780 (SEP)
+[PASS] Opt-X+Uniform-T  | sum(T)=16, min_d2=0.3311>=0.0625 | worst_linf=0.0000 (COL)
+[PASS] Diff-Evolution   | sum(T)=16, min_d2=0.0649>=0.0625 | worst_linf=0.0031 (COL)
+[PASS] CGR-16-v3 strictly separated (> 1/25) on all 6 baselines' worst-case witnesses
+
+OVERALL RUN12 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+================================================================================
