@@ -1,0 +1,21 @@
+================================================================================
+P59 v2.0 (Run08) — verify_run08.py Exact Rational Audit (stdlib Fraction only)
+================================================================================
+--- Scale N=16 ---
+[PASS] Config UG-16      | N=16, in_[-1,1]^2=True, sum(T)=16
+[PASS] Config B1-Dopt-16 | N=16, in_[-1,1]^2=True, sum(T)=16
+[PASS] Config CGR-16     | N=16, in_[-1,1]^2=True, sum(T)=16
+[PASS] Witness F=5 | UG=0.0000<=0.04 | B1=0.0000<=0.04 | CGR=0.2168>0.04
+[PASS] CGR-16 cuts cleared: 23/23 (min_linf=0.1986 > 0.04)
+[PASS] Emergence CGR-16 | core=10/16 (rho_c/p=6.82>1), SA1(T>6/5)=3, RA1(T<4/5)=3, Tmax/Tmin=152/67 (2.27>2)
+--- Scale N=36 ---
+[PASS] Config UG-36      | N=36, in_[-1,1]^2=True, sum(T)=36
+[PASS] Config B1-Dopt-36 | N=36, in_[-1,1]^2=True, sum(T)=36
+[PASS] Config CGR-36     | N=36, in_[-1,1]^2=True, sum(T)=36
+[PASS] Witness F=5 | UG=0.0000<=0.04 | B1=0.0000<=0.04 | CGR=0.5103>0.04
+[PASS] CGR-36 cuts cleared: 8/8 (min_linf=0.5100 > 0.04)
+[PASS] Emergence CGR-36 | core=15/36 (rho_c/p=2.92>1), SA1(T>6/5)=4, RA1(T<4/5)=13, Tmax/Tmin=51/11 (4.64>2)
+
+OVERALL RUN08 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+================================================================================

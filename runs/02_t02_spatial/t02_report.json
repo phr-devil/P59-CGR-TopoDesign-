@@ -1,0 +1,115 @@
+{
+  "contract": "THEORY_FREEZE_v1.0",
+  "timestamp": "2026-12-01T22:24:01",
+  "overall_pass": true,
+  "third_party_modules": [],
+  "checks": {
+    "aperture_and_budget": {
+      "pass": true,
+      "aperture_ok": true,
+      "budget_ok": true
+    },
+    "tr11_high_load_separation": {
+      "pass": true,
+      "F": "5",
+      "c_A": [
+        "-3/5",
+        "0"
+      ],
+      "c_B": [
+        "3/5",
+        "0"
+      ],
+      "d2_AB": "36/25",
+      "UG-U": {
+        "obs_A": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "obs_B": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "linf": "0",
+        "status": "COLLISION"
+      },
+      "BIO-H": {
+        "obs_A": [
+          "1",
+          "125/148",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "obs_B": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "node1_A": "125/148",
+        "node1_B": "1",
+        "linf": "23/148",
+        "status": "SEPARATED"
+      },
+      "diagnostics": {
+        "BIO-U_linf": "0",
+        "BIO-H-orig_linf": "0"
+      }
+    },
+    "core_region": {
+      "pass": true,
+      "radius": "1/4",
+      "radius_sq": "1/16",
+      "max_pair_d2": "1/4",
+      "sampled_disk_points": 49,
+      "sampled_max_d2": "1/4"
+    },
+    "corner_negative": {
+      "pass": true,
+      "F": "1/2",
+      "c": [
+        "7/4",
+        "7/4"
+      ],
+      "ug6_corner_node": [
+        "1",
+        "1"
+      ],
+      "ug6_corner_signal": "4/17",
+      "ug6_all_signals": [
+        "4/129",
+        "4/93",
+        "4/73",
+        "4/73",
+        "4/37",
+        "4/17"
+      ],
+      "bio6_all_signals": [
+        "4/57",
+        "100/993",
+        "20/149",
+        "20/261",
+        "100/2113",
+        "100/2113"
+      ],
+      "bio6_max_signal": "20/149"
+    },
+    "tr2_kernel_perturbation": {
+      "pass": true,
+      "delta_eff": "13/150",
+      "two_delta_eff": "13/75"
+    }
+  }
+}

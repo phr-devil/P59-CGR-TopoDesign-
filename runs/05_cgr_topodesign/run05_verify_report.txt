@@ -1,0 +1,15 @@
+==============================================================================
+P59 Batch 3 (Run05) — verify_run05.py Exact Rational Audit (stdlib Fraction only)
+==============================================================================
+[PASS] Config UG-U            | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config BIO-H           | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config B1-Dopt         | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config CGR-TopoDesign  | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Witness F=5/2 (d2=36/25) | B1=0<=1/25 | BIO-H=171/296>1/25 | CGR=125/378>1/25
+[PASS] Witness F=5   (d2=36/25) | B1=0<=1/25 | BIO-H=23/148>1/25 | CGR=97674557/241183307>1/25
+[PASS] CGR cuts cleared: 48/48 (min_cut_linf=106/581 > 1/25)
+[PASS] 3D FEM (H/p=1/2) force balance: rel_err_z=1.11e-15 < 1e-10
+
+OVERALL RUN05 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+==============================================================================

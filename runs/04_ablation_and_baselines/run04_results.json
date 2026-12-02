@@ -1,0 +1,909 @@
+{
+  "contract": "THEORY_FREEZE_v1.0",
+  "timestamp": "2026-12-01T22:38:55",
+  "configs": {
+    "UG-U": {
+      "name": "UG-U",
+      "geometry": "UG-6",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "UG-H": {
+      "name": "UG-H",
+      "geometry": "UG-6",
+      "threshold_mode": "H",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "thresholds": [
+        "4/5",
+        "2",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "BIO-U": {
+      "name": "BIO-U",
+      "geometry": "BIO-6",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4/5",
+          "0"
+        ],
+        [
+          "2/5",
+          "4/5"
+        ],
+        [
+          "-2/5",
+          "4/5"
+        ],
+        [
+          "-4/5",
+          "0"
+        ],
+        [
+          "0",
+          "-4/5"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "BIO-H": {
+      "name": "BIO-H",
+      "geometry": "BIO-6",
+      "threshold_mode": "H",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4/5",
+          "0"
+        ],
+        [
+          "2/5",
+          "4/5"
+        ],
+        [
+          "-2/5",
+          "4/5"
+        ],
+        [
+          "-4/5",
+          "0"
+        ],
+        [
+          "0",
+          "-4/5"
+        ]
+      ],
+      "thresholds": [
+        "4/5",
+        "2",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "B1-Dopt": {
+      "name": "B1-Dopt",
+      "geometry": "B1-Dopt",
+      "threshold_mode": "U",
+      "assumption": "linear no-saturation Fisher/CRLB D-optimal on core disk",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "41/84",
+          "108/557"
+        ],
+        [
+          "-59/776",
+          "-79/152"
+        ],
+        [
+          "241/585",
+          "-169/519"
+        ],
+        [
+          "72/947",
+          "79/152"
+        ],
+        [
+          "-241/585",
+          "183/562"
+        ],
+        [
+          "-41/84",
+          "-108/557"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false,
+      "core_eval_points": 29,
+      "fisher_mean_logdet": 1.5430804336690012,
+      "fisher_min_logdet": 1.3502508455862756,
+      "coord_denominator_bound": 1000
+    }
+  },
+  "analytical_b1_audit": {
+    "fisher_core_d_optimality": {
+      "UG-U": {
+        "mean_logdet": -2.000079,
+        "min_logdet": -2.03922
+      },
+      "UG-H": {
+        "mean_logdet": -2.000079,
+        "min_logdet": -2.03922
+      },
+      "BIO-U": {
+        "mean_logdet": 0.651719,
+        "min_logdet": 0.437917
+      },
+      "BIO-H": {
+        "mean_logdet": 0.651719,
+        "min_logdet": 0.437917
+      },
+      "B1-Dopt": {
+        "mean_logdet": 1.54308,
+        "min_logdet": 1.350251
+      }
+    },
+    "canonical_witness_F5": {
+      "F": "5",
+      "c_A": [
+        "-3/5",
+        "0"
+      ],
+      "c_B": [
+        "3/5",
+        "0"
+      ],
+      "d2": "36/25",
+      "readouts": {
+        "UG-U": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "status": "COLLISION"
+        },
+        "UG-H": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "status": "COLLISION"
+        },
+        "BIO-U": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "status": "COLLISION"
+        },
+        "BIO-H": {
+          "y_A": [
+            "1",
+            "125/148",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "23/148",
+          "status": "SEPARATED"
+        },
+        "B1-Dopt": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "status": "COLLISION"
+        }
+      }
+    },
+    "min_force_breakdown_witness": {
+      "F": "5/2",
+      "c_A": [
+        "-3/5",
+        "0"
+      ],
+      "c_B": [
+        "3/5",
+        "0"
+      ],
+      "d2": "36/25",
+      "B1-Dopt": {
+        "y_A": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "y_B": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "linf": "0",
+        "status": "COLLISION"
+      },
+      "BIO-H": {
+        "y_A": [
+          "1",
+          "125/296",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "y_B": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "linf": "171/296",
+        "status": "SEPARATED"
+      }
+    }
+  },
+  "fem_5level_sweep": [
+    {
+      "H_over_pitch": "1/4",
+      "thickness_m": 0.0025,
+      "mesh": [
+        12,
+        12,
+        2
+      ],
+      "fem_setup_s": 6.254,
+      "force_balance": {
+        "passed": true,
+        "rel_err_z": 4.440892098500626e-15,
+        "rel_err_l2": 4.554366087114377e-15,
+        "moment_rel_err": 4.195582995229483e-15
+      },
+      "k_peak_uz_m_per_N": 0.002002150981592488,
+      "mechanical_lowpass": {
+        "sigma_eff_fit": 0.30883,
+        "eps_K_fit_float": 0.732534,
+        "eps_K_sig1_float": 1.016929
+      },
+      "tr2_delta_eff_audit": {
+        "delta": "1/50",
+        "F_max": "6",
+        "T_min": "4/5",
+        "eps_K_upper_rational": "146507/200000",
+        "delta_eff_rational": "441121/80000",
+        "two_delta_eff_rational": "441121/40000",
+        "empirical_max_obs_diff_rational": "2161453/1000000",
+        "bound_rhs_delta_eff_minus_delta": "439521/80000",
+        "bound_holds": true
+      },
+      "layouts": {
+        "UG-U": {
+          "origin_minimax_force_err": 2.875,
+          "spatial_collision_rate": 0.175556,
+          "spatial_collisions": "79/450",
+          "tpd_resolution_rate": 0.25,
+          "tpd_resolved": "6/24"
+        },
+        "UG-H": {
+          "origin_minimax_force_err": 2.875,
+          "spatial_collision_rate": 0.14,
+          "spatial_collisions": "63/450",
+          "tpd_resolution_rate": 0.333333,
+          "tpd_resolved": "8/24"
+        },
+        "BIO-U": {
+          "origin_minimax_force_err": 2.52,
+          "spatial_collision_rate": 0.08,
+          "spatial_collisions": "36/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        },
+        "BIO-H": {
+          "origin_minimax_force_err": 2.616,
+          "spatial_collision_rate": 0.051111,
+          "spatial_collisions": "23/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        },
+        "B1-Dopt": {
+          "origin_minimax_force_err": 0.601797,
+          "spatial_collision_rate": 0.068889,
+          "spatial_collisions": "31/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        }
+      },
+      "fem_b1_breakdown_witness": {
+        "F": "1",
+        "c_A": [
+          "-4/5",
+          "-4/5"
+        ],
+        "c_B": [
+          "-4/5",
+          "2/5"
+        ],
+        "d2": "36/25",
+        "K_fem_B1_A": [
+          "-71/269073",
+          "-1877/189732",
+          "-243/411391",
+          "-56/234313",
+          "-184/201097",
+          "-1337/99844"
+        ],
+        "K_fem_B1_B": [
+          "-173/215985",
+          "-403/274357",
+          "-123/669241",
+          "-4275/929939",
+          "22732/898745",
+          "-12693/950729"
+        ],
+        "K_fem_BIOH_A": [
+          "-1857/945335",
+          "-12/79367",
+          "-53/896048",
+          "-100/422129",
+          "-4159/713218",
+          "-4159/713218"
+        ],
+        "K_fem_BIOH_B": [
+          "-1839/582820",
+          "-102/387917",
+          "-381/526535",
+          "1593/999622",
+          "-6299/102337",
+          "-109/405278"
+        ],
+        "B1_linf": "4736706084/180734923265",
+        "BIOH_linf": "20334702995/291954361864"
+      },
+      "elapsed_s": 6.295
+    },
+    {
+      "H_over_pitch": "1/2",
+      "thickness_m": 0.005,
+      "mesh": [
+        12,
+        12,
+        2
+      ],
+      "fem_setup_s": 6.11,
+      "force_balance": {
+        "passed": true,
+        "rel_err_z": 1.1102230246251565e-15,
+        "rel_err_l2": 1.1581627662631593e-15,
+        "moment_rel_err": 8.2430193206825835e-16
+      },
+      "k_peak_uz_m_per_N": 0.00288743752126654,
+      "mechanical_lowpass": {
+        "sigma_eff_fit": 0.30883,
+        "eps_K_fit_float": 0.686462,
+        "eps_K_sig1_float": 0.945397
+      },
+      "tr2_delta_eff_audit": {
+        "delta": "1/50",
+        "F_max": "6",
+        "T_min": "4/5",
+        "eps_K_upper_rational": "686463/1000000",
+        "delta_eff_rational": "2067389/400000",
+        "two_delta_eff_rational": "2067389/200000",
+        "empirical_max_obs_diff_rational": "812479/500000",
+        "bound_rhs_delta_eff_minus_delta": "2059389/400000",
+        "bound_holds": true
+      },
+      "layouts": {
+        "UG-U": {
+          "origin_minimax_force_err": 2.875,
+          "spatial_collision_rate": 0.308889,
+          "spatial_collisions": "139/450",
+          "tpd_resolution_rate": 0.166667,
+          "tpd_resolved": "4/24"
+        },
+        "UG-H": {
+          "origin_minimax_force_err": 2.875,
+          "spatial_collision_rate": 0.202222,
+          "spatial_collisions": "91/450",
+          "tpd_resolution_rate": 0.208333,
+          "tpd_resolved": "5/24"
+        },
+        "BIO-U": {
+          "origin_minimax_force_err": 2.52,
+          "spatial_collision_rate": 0.102222,
+          "spatial_collisions": "46/450",
+          "tpd_resolution_rate": 0.833333,
+          "tpd_resolved": "20/24"
+        },
+        "BIO-H": {
+          "origin_minimax_force_err": 2.616,
+          "spatial_collision_rate": 0.057778,
+          "spatial_collisions": "26/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        },
+        "B1-Dopt": {
+          "origin_minimax_force_err": 0.568023,
+          "spatial_collision_rate": 0.062222,
+          "spatial_collisions": "28/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        }
+      },
+      "fem_b1_breakdown_witness": {
+        "F": "1",
+        "c_A": [
+          "-4/5",
+          "-4/5"
+        ],
+        "c_B": [
+          "-4/5",
+          "4/5"
+        ],
+        "d2": "64/25",
+        "K_fem_B1_A": [
+          "-507/437716",
+          "-39/4228",
+          "-982/420145",
+          "-614/506007",
+          "-3261/959891",
+          "-6109/915525"
+        ],
+        "K_fem_B1_B": [
+          "-1099/613653",
+          "-252/173695",
+          "-1046/897921",
+          "-6911/864426",
+          "3222/741901",
+          "-2867/493354"
+        ],
+        "K_fem_BIOH_A": [
+          "-836/318551",
+          "-291/341773",
+          "-445/774931",
+          "-126/96317",
+          "-5859/502066",
+          "-5859/502066"
+        ],
+        "K_fem_BIOH_B": [
+          "-836/318551",
+          "-291/341773",
+          "-2299/496634",
+          "10152/269461",
+          "-5859/502066",
+          "-291/341773"
+        ],
+        "B1_linf": "5708649/734382460",
+        "BIOH_linf": "2529405675/51907350274"
+      },
+      "elapsed_s": 6.154
+    },
+    {
+      "H_over_pitch": "1",
+      "thickness_m": 0.01,
+      "mesh": [
+        12,
+        12,
+        2
+      ],
+      "fem_setup_s": 5.474,
+      "force_balance": {
+        "passed": true,
+        "rel_err_z": 5.551115123125783e-16,
+        "rel_err_l2": 5.879362772847378e-16,
+        "moment_rel_err": 1.175826132494932e-15
+      },
+      "k_peak_uz_m_per_N": 0.003097038231044877,
+      "mechanical_lowpass": {
+        "sigma_eff_fit": 0.364898,
+        "eps_K_fit_float": 0.625063,
+        "eps_K_sig1_float": 0.852756
+      },
+      "tr2_delta_eff_audit": {
+        "delta": "1/50",
+        "F_max": "6",
+        "T_min": "4/5",
+        "eps_K_upper_rational": "625063/1000000",
+        "delta_eff_rational": "1883189/400000",
+        "two_delta_eff_rational": "1883189/200000",
+        "empirical_max_obs_diff_rational": "499591/500000",
+        "bound_rhs_delta_eff_minus_delta": "1875189/400000",
+        "bound_holds": true
+      },
+      "layouts": {
+        "UG-U": {
+          "origin_minimax_force_err": 2.875,
+          "spatial_collision_rate": 0.086667,
+          "spatial_collisions": "39/450",
+          "tpd_resolution_rate": 0.083333,
+          "tpd_resolved": "2/24"
+        },
+        "UG-H": {
+          "origin_minimax_force_err": 2.875,
+          "spatial_collision_rate": 0.122222,
+          "spatial_collisions": "55/450",
+          "tpd_resolution_rate": 0.083333,
+          "tpd_resolved": "2/24"
+        },
+        "BIO-U": {
+          "origin_minimax_force_err": 2.52,
+          "spatial_collision_rate": 0.011111,
+          "spatial_collisions": "5/450",
+          "tpd_resolution_rate": 0.75,
+          "tpd_resolved": "18/24"
+        },
+        "BIO-H": {
+          "origin_minimax_force_err": 2.616,
+          "spatial_collision_rate": 0.008889,
+          "spatial_collisions": "4/450",
+          "tpd_resolution_rate": 0.875,
+          "tpd_resolved": "21/24"
+        },
+        "B1-Dopt": {
+          "origin_minimax_force_err": 0.282003,
+          "spatial_collision_rate": 0.028889,
+          "spatial_collisions": "13/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        }
+      },
+      "fem_b1_breakdown_witness": {
+        "F": "1",
+        "c_A": [
+          "-4/5",
+          "-4/5"
+        ],
+        "c_B": [
+          "-4/5",
+          "4/5"
+        ],
+        "d2": "64/25",
+        "K_fem_B1_A": [
+          "-1165/743143",
+          "8698/850459",
+          "-895/421111",
+          "-1373/836129",
+          "-1841/755560",
+          "12228/564911"
+        ],
+        "K_fem_B1_B": [
+          "-661/325995",
+          "-1745/947167",
+          "-682/437821",
+          "364/213739",
+          "4606/127697",
+          "-200/451809"
+        ],
+        "K_fem_BIOH_A": [
+          "602/642429",
+          "-1547/954528",
+          "-1126/984317",
+          "-2074/845487",
+          "1151/359214",
+          "1151/359214"
+        ],
+        "K_fem_BIOH_B": [
+          "602/642429",
+          "-1547/954528",
+          "-1377/349069",
+          "31394/330113",
+          "1151/359214",
+          "-1547/954528"
+        ],
+        "B1_linf": "3715199537/96482745320",
+        "BIOH_linf": "34034841550/279106250031"
+      },
+      "elapsed_s": 5.513
+    },
+    {
+      "H_over_pitch": "3/2",
+      "thickness_m": 0.015,
+      "mesh": [
+        12,
+        12,
+        3
+      ],
+      "fem_setup_s": 8.435,
+      "force_balance": {
+        "passed": true,
+        "rel_err_z": 2.220446049250313e-16,
+        "rel_err_l2": 6.586246120774932e-16,
+        "moment_rel_err": 6.11848244204084e-16
+      },
+      "k_peak_uz_m_per_N": 0.003262835967939158,
+      "mechanical_lowpass": {
+        "sigma_eff_fit": 0.406989,
+        "eps_K_fit_float": 0.596285,
+        "eps_K_sig1_float": 0.812855
+      },
+      "tr2_delta_eff_audit": {
+        "delta": "1/50",
+        "F_max": "6",
+        "T_min": "4/5",
+        "eps_K_upper_rational": "119257/200000",
+        "delta_eff_rational": "359371/80000",
+        "two_delta_eff_rational": "359371/40000",
+        "empirical_max_obs_diff_rational": "935919/1000000",
+        "bound_rhs_delta_eff_minus_delta": "357771/80000",
+        "bound_holds": true
+      },
+      "layouts": {
+        "UG-U": {
+          "origin_minimax_force_err": 2.340763,
+          "spatial_collision_rate": 0.011111,
+          "spatial_collisions": "5/450",
+          "tpd_resolution_rate": 0.083333,
+          "tpd_resolved": "2/24"
+        },
+        "UG-H": {
+          "origin_minimax_force_err": 1.87261,
+          "spatial_collision_rate": 0.006667,
+          "spatial_collisions": "3/450",
+          "tpd_resolution_rate": 0.125,
+          "tpd_resolved": "3/24"
+        },
+        "BIO-U": {
+          "origin_minimax_force_err": 0.84659,
+          "spatial_collision_rate": 0.002222,
+          "spatial_collisions": "1/450",
+          "tpd_resolution_rate": 0.833333,
+          "tpd_resolved": "20/24"
+        },
+        "BIO-H": {
+          "origin_minimax_force_err": 0.677272,
+          "spatial_collision_rate": 0.002222,
+          "spatial_collisions": "1/450",
+          "tpd_resolution_rate": 0.875,
+          "tpd_resolved": "21/24"
+        },
+        "B1-Dopt": {
+          "origin_minimax_force_err": 0.195099,
+          "spatial_collision_rate": 0.0,
+          "spatial_collisions": "0/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        }
+      },
+      "fem_b1_breakdown_witness": null,
+      "elapsed_s": 8.473
+    },
+    {
+      "H_over_pitch": "2",
+      "thickness_m": 0.02,
+      "mesh": [
+        12,
+        12,
+        4
+      ],
+      "fem_setup_s": 11.436,
+      "force_balance": {
+        "passed": true,
+        "rel_err_z": 6.661338147750939e-16,
+        "rel_err_l2": 1.6523348105712407e-15,
+        "moment_rel_err": 1.6656899440369121e-15
+      },
+      "k_peak_uz_m_per_N": 0.0033477059024930498,
+      "mechanical_lowpass": {
+        "sigma_eff_fit": 0.406988,
+        "eps_K_fit_float": 0.57895,
+        "eps_K_sig1_float": 0.790863
+      },
+      "tr2_delta_eff_audit": {
+        "delta": "1/50",
+        "F_max": "6",
+        "T_min": "4/5",
+        "eps_K_upper_rational": "11579/20000",
+        "delta_eff_rational": "34897/8000",
+        "two_delta_eff_rational": "34897/4000",
+        "empirical_max_obs_diff_rational": "819597/1000000",
+        "bound_rhs_delta_eff_minus_delta": "34737/8000",
+        "bound_holds": true
+      },
+      "layouts": {
+        "UG-U": {
+          "origin_minimax_force_err": 0.831468,
+          "spatial_collision_rate": 0.006667,
+          "spatial_collisions": "3/450",
+          "tpd_resolution_rate": 0.083333,
+          "tpd_resolved": "2/24"
+        },
+        "UG-H": {
+          "origin_minimax_force_err": 0.665174,
+          "spatial_collision_rate": 0.006667,
+          "spatial_collisions": "3/450",
+          "tpd_resolution_rate": 0.125,
+          "tpd_resolved": "3/24"
+        },
+        "BIO-U": {
+          "origin_minimax_force_err": 0.481519,
+          "spatial_collision_rate": 0.0,
+          "spatial_collisions": "0/450",
+          "tpd_resolution_rate": 0.791667,
+          "tpd_resolved": "19/24"
+        },
+        "BIO-H": {
+          "origin_minimax_force_err": 0.385215,
+          "spatial_collision_rate": 0.0,
+          "spatial_collisions": "0/450",
+          "tpd_resolution_rate": 0.875,
+          "tpd_resolved": "21/24"
+        },
+        "B1-Dopt": {
+          "origin_minimax_force_err": 0.164161,
+          "spatial_collision_rate": 0.0,
+          "spatial_collisions": "0/450",
+          "tpd_resolution_rate": 1.0,
+          "tpd_resolved": "24/24"
+        }
+      },
+      "fem_b1_breakdown_witness": null,
+      "elapsed_s": 11.484
+    }
+  ],
+  "exact_verified": false
+}

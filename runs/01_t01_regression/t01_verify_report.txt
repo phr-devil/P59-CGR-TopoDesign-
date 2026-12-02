@@ -1,0 +1,13 @@
+==============================================================================
+P59 Run01 — verify_t01.py Exact Rational Regression Report (stdlib Fraction only)
+==============================================================================
+[PASS] T01_FULL_UU        | R_th=39/25   R_calc=39/25   diff=0 | FAIL     (COLLISION) | mm=True | N/A (COLLISION)
+[PASS] T01_FULL_HS        | R_th=39/200  R_calc=39/200  diff=0 | PASS     (SEPARATED) | mm=True | SEPARATED exact_verified=True (leaves=3, internal=2)
+[PASS] T01_ZERO_NOISE_UU  | R_th=3/2     R_calc=3/2     diff=0 | FAIL     (COLLISION) | mm=True | N/A (COLLISION)
+[PASS] T01_LOW_HS         | R_th=3/200   R_calc=3/200   diff=0 | PASS     (SEPARATED) | mm=True | SEPARATED exact_verified=True (leaves=2, internal=1)
+[PASS] T01_MID_NEG_UU     | R_th=3/50    R_calc=3/50    diff=0 | NEG_PASS (SEPARATED) | mm=True | SEPARATED exact_verified=True (leaves=2, internal=1)
+[PASS] T01_MID_NEG_HS     | R_th=39/200  R_calc=39/200  diff=0 | NEG_FAIL (SEPARATED) | mm=True | SEPARATED exact_verified=True (leaves=3, internal=2)
+
+OVERALL T01 REGRESSION : 6/6 PASS (ZERO ERROR)
+Third-party modules    : none (pure Python stdlib fractions.Fraction)
+==============================================================================

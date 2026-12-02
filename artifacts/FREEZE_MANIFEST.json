@@ -1,0 +1,148 @@
+{
+  "project": "P59 — Bionic Heterogeneous Sensor Array Topology & Spatial Information Limits",
+  "contract": "P59_v2.0_FREEZE (Run01-Run08)",
+  "generated_at": "2026-12-02T00:10:56",
+  "total_frozen_files": 28,
+  "files": [
+    {
+      "path": "theory/THEORY_FREEZE_v1.0.md",
+      "bytes": 4019,
+      "sha256": "f47c08550fbe7594575f6079bb5c63b37a84c8f06c96820414d7266067bebe4e"
+    },
+    {
+      "path": "theory/T01_handoff.md",
+      "bytes": 3623,
+      "sha256": "6d327aff4b0eac1351a02b80c5eac8efb076b7a3d8f60be57238deb82a132249"
+    },
+    {
+      "path": "theory/T02_handoff.md",
+      "bytes": 1908,
+      "sha256": "e181e211db45c14c7cd99a7a858cba0c9a43ed78057174a41cea8e51e81babc8"
+    },
+    {
+      "path": "theory/T03_handoff.md",
+      "bytes": 1621,
+      "sha256": "8c16132f2b58750ac4032cbd2b30cecd7b31d7d4692e6fa00fd2cda7a0a2d8e8"
+    },
+    {
+      "path": "runs/01_t01_regression/t01_results.json",
+      "bytes": 12237,
+      "sha256": "6563c3af2b84c665aafbe71898cfe73f2df49a4b7469ab5ed61668344952ac94"
+    },
+    {
+      "path": "runs/01_t01_regression/t01_verify_report.txt",
+      "bytes": 1284,
+      "sha256": "e881e6d10817408967bc87121568cba083b12f429356314ff803ab02578d1c4e"
+    },
+    {
+      "path": "runs/02_t02_spatial/t02_report.json",
+      "bytes": 2195,
+      "sha256": "bb077570c5bd95835f295abdb059d75dc615bcc710d0096c0395bec926bb67a3"
+    },
+    {
+      "path": "runs/03_t03_tpd/t03_report.json",
+      "bytes": 7653,
+      "sha256": "ec83bd634129556e9392437d01c99f2b1df9e2478825d1c380921b56d1fe2c92"
+    },
+    {
+      "path": "runs/04_ablation_and_baselines/run04_results.json",
+      "bytes": 21949,
+      "sha256": "fd708c6154e895ba5c4bbc44a1bf27ca6c69a2d7b0cb003c682a7d95b9dead05"
+    },
+    {
+      "path": "runs/04_ablation_and_baselines/run04_verify_report.txt",
+      "bytes": 1903,
+      "sha256": "034af4027b82576598e442e81266fa90ad7becc204af349cacab38c18ca0463c"
+    },
+    {
+      "path": "runs/05_cgr_topodesign/run05_cgr_results.json",
+      "bytes": 19491,
+      "sha256": "d57fec62b12b9904742fb7f46f5816b4d6be554da4412fc0e44c702425b700db"
+    },
+    {
+      "path": "runs/05_cgr_topodesign/run05_verify_report.txt",
+      "bytes": 1015,
+      "sha256": "f01e13c5bfb2d3c766e8ce4133911468626ff7420b2c2ba1b95d71c2bba93871"
+    },
+    {
+      "path": "runs/06_soft_saturation/run06_results.json",
+      "bytes": 29805,
+      "sha256": "6b4dbbd02beff369d15782a20aa15f6548b3e5e2c454c45a612195a4d1e0f543"
+    },
+    {
+      "path": "runs/06_soft_saturation/run06_verify_report.txt",
+      "bytes": 1297,
+      "sha256": "0edac376d76641593642b99267370821744129d72db5e9fb6268016d57428a65"
+    },
+    {
+      "path": "runs/07_hertz_and_fault/run07_results.json",
+      "bytes": 17641,
+      "sha256": "9d5ce04c0be641e8cba3946c9a0a732a1e182f07bfcbb3097f544527cde3737a"
+    },
+    {
+      "path": "runs/07_hertz_and_fault/run07_verify_report.txt",
+      "bytes": 1257,
+      "sha256": "3ceaf9ebe6193a86d932e3e5573c29a2c9c131ec5c6e17f13574d02d7ec685b4"
+    },
+    {
+      "path": "runs/08_scale_bio_emergence/run08_results.json",
+      "bytes": 33903,
+      "sha256": "749d46934997f2c3158a783ccc3ae079196bb341e0af0ecc61ba8459c0cd3810"
+    },
+    {
+      "path": "runs/08_scale_bio_emergence/run08_verify_report.txt",
+      "bytes": 1345,
+      "sha256": "104781771079872192318dec5ee35513a7fd5df9e8abbf2227b9982d62c1cf0d"
+    },
+    {
+      "path": "artifacts/figures/fig1_t01_minimax_and_b1_breakdown.pdf",
+      "bytes": 41938,
+      "sha256": "42113c93c0c4d99ab9a81a474af6a6d185827a9b4049645739b05ad7b32cc39f"
+    },
+    {
+      "path": "artifacts/figures/fig1_t01_minimax_and_b1_breakdown.png",
+      "bytes": 238441,
+      "sha256": "fdd4ca2ffac4b4f4181e445ce5406a4a10dad8d97c5a95fe4bbcf00f4fae9e2e"
+    },
+    {
+      "path": "artifacts/figures/fig2_fem_scaling_and_ablation.pdf",
+      "bytes": 43175,
+      "sha256": "6e5956b6935d53b1551244fb59ef74767794ce3a5732fbae4788595941cb92d0"
+    },
+    {
+      "path": "artifacts/figures/fig2_fem_scaling_and_ablation.png",
+      "bytes": 413089,
+      "sha256": "f0a3d49636b5a0d7c9cc2990487a820e25621e3b0feb2280c79431c86d73aec6"
+    },
+    {
+      "path": "artifacts/figures/fig3_topology_and_tpd_anisotropy.pdf",
+      "bytes": 44908,
+      "sha256": "eff72e498b39326dca343733f95c338525a7274c4054b1951e4ca224e10d1f01"
+    },
+    {
+      "path": "artifacts/figures/fig3_topology_and_tpd_anisotropy.png",
+      "bytes": 319394,
+      "sha256": "dd2d37ed21415f265332f494c2b09c0681497468fb2c5d1fa1ddf90fccd1ef43"
+    },
+    {
+      "path": "artifacts/figures/fig4_v2_soft_sat_hertz_fault.pdf",
+      "bytes": 46103,
+      "sha256": "c750d4cfd02296a9b3f3166b36ce1747dadefc9d5b65de3d38cd442a64d2b173"
+    },
+    {
+      "path": "artifacts/figures/fig4_v2_soft_sat_hertz_fault.png",
+      "bytes": 409565,
+      "sha256": "5a5cf189211a5ca81edc469e4a94389997e8ca07d82a319b7c6e0b897a72c3bd"
+    },
+    {
+      "path": "artifacts/figures/fig5_v2_scale_emergence_n16_n36.pdf",
+      "bytes": 60747,
+      "sha256": "b1f8a1ee086c453b53fb8173673507a7e981041ae52b7ab05f7a91c8fb019126"
+    },
+    {
+      "path": "artifacts/figures/fig5_v2_scale_emergence_n16_n36.png",
+      "bytes": 506427,
+      "sha256": "a0629fbc489fa94edd229121f1296a6cd887f6bb5512bd543835fd44039a62e0"
+    }
+  ]
+}

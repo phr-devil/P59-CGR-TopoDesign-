@@ -1,0 +1,22 @@
+==============================================================================
+P59 Batch 2 (Run04) — verify_run04.py Exact Rational Audit (stdlib Fraction only)
+==============================================================================
+[PASS] Config UG-U     | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config UG-H     | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config BIO-U    | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config BIO-H    | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config B1-Dopt  | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Canonical F=5 witness        | F=5, d2=36/25 > 1 | B1-Dopt linf=0 <= 1/25 (COLLISION) vs BIO-H linf=23/148 > 1/25 (SEPARATED)
+[PASS] Min-force breakdown witness  | F=5/2, d2=36/25 > 1 | B1-Dopt linf=0 <= 1/25 (COLLISION) vs BIO-H linf=171/296 > 1/25 (SEPARATED)
+
+[3D FEM 5-Level H/pitch Audit]
+[PASS] H/p=1/4 | bal=4.44e-15 | delta_eff=441121/80000 (emp_err=2161453/1000000 <= 439521/80000) | FEM_witness: F=1, B1=4736706084/180734923265<=1/25 < BIOH=20334702995/291954361864
+[PASS] H/p=1/2 | bal=1.11e-15 | delta_eff=2067389/400000 (emp_err=812479/500000 <= 2059389/400000) | FEM_witness: F=1, B1=5708649/734382460<=1/25 < BIOH=2529405675/51907350274
+[PASS] H/p=  1 | bal=5.55e-16 | delta_eff=1883189/400000 (emp_err=499591/500000 <= 1875189/400000) | FEM_witness: F=1, B1=3715199537/96482745320<=1/25 < BIOH=34034841550/279106250031
+[PASS] H/p=3/2 | bal=2.22e-16 | delta_eff=359371/80000 (emp_err=935919/1000000 <= 357771/80000) | FEM_witness: none
+[PASS] H/p=  2 | bal=6.66e-16 | delta_eff=34897/8000 (emp_err=819597/1000000 <= 34737/8000) | FEM_witness: none
+
+Verified 3D FEM B1-Dopt breakdown levels : 3/5
+OVERALL RUN04 AUDIT                      : ALL PASS (EXACT VERIFIED)
+Third-party modules                      : none (pure Python stdlib fractions.Fraction)
+==============================================================================

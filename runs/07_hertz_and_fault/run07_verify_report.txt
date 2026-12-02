@@ -1,0 +1,16 @@
+================================================================================
+P59 v2.0 (Run07) — verify_run07.py Exact Rational Audit (stdlib Fraction only)
+================================================================================
+[PASS] Config UG-U            | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config BIO-H           | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config B1-Dopt         | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config CGR-TopoDesign  | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Hertz 9-pt quadrature | sum(w)=1, CoP=(0,0), E[r^2]=2/5==2/5, in_disk=True
+[PASS] W1_cross_scale_spatial_force | UG-U=0.0000(COL) | B1-Dopt=0.0000(COL) | BIO-H=0.1451(SEP) | CGR-TopoDesign=0.3937(SEP)
+[PASS] W2_same_center_large_vs_small | UG-U=0.0000(COL) | B1-Dopt=0.0000(COL) | BIO-H=0.1086(SEP) | CGR-TopoDesign=0.3527(SEP)
+[PASS] 3D FEM Hertz (H/p=1/2) force balance: rel_err_z=1.11e-15 < 1e-10
+[PASS] k=1 Fault Witness (F=5, dropout==stuck1) | UG-U=0.0000(COL) | B1-Dopt=0.0000(COL) | BIO-H=0.0000(COL) | CGR-TopoDesign=0.4048(SEP)
+
+OVERALL RUN07 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+================================================================================

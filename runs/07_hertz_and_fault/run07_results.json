@@ -1,0 +1,804 @@
+{
+  "contract": "P59_v2.0_Run07_HertzAndFault",
+  "timestamp": "2026-12-02T00:00:08",
+  "elapsed_s": 3.285,
+  "hertz_quadrature": {
+    "n_points": 9,
+    "nodes_and_weights": [
+      [
+        "0",
+        "0",
+        "11/60"
+      ],
+      [
+        "1/2",
+        "0",
+        "1/10"
+      ],
+      [
+        "-1/2",
+        "0",
+        "1/10"
+      ],
+      [
+        "0",
+        "1/2",
+        "1/10"
+      ],
+      [
+        "0",
+        "-1/2",
+        "1/10"
+      ],
+      [
+        "3/5",
+        "3/5",
+        "5/48"
+      ],
+      [
+        "-3/5",
+        "3/5",
+        "5/48"
+      ],
+      [
+        "3/5",
+        "-3/5",
+        "5/48"
+      ],
+      [
+        "-3/5",
+        "-3/5",
+        "5/48"
+      ]
+    ],
+    "exact_weight_sum": "1",
+    "exact_radial_second_moment": "2/5"
+  },
+  "configs": {
+    "UG-U": {
+      "name": "UG-U",
+      "geometry": "UG-6",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "BIO-H": {
+      "name": "BIO-H",
+      "geometry": "BIO-6",
+      "threshold_mode": "H",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4/5",
+          "0"
+        ],
+        [
+          "2/5",
+          "4/5"
+        ],
+        [
+          "-2/5",
+          "4/5"
+        ],
+        [
+          "-4/5",
+          "0"
+        ],
+        [
+          "0",
+          "-4/5"
+        ]
+      ],
+      "thresholds": [
+        "4/5",
+        "2",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "B1-Dopt": {
+      "name": "B1-Dopt",
+      "geometry": "B1-Dopt",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "41/84",
+          "108/557"
+        ],
+        [
+          "-59/776",
+          "-79/152"
+        ],
+        [
+          "241/585",
+          "-169/519"
+        ],
+        [
+          "72/947",
+          "79/152"
+        ],
+        [
+          "-241/585",
+          "183/562"
+        ],
+        [
+          "-41/84",
+          "-108/557"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "CGR-TopoDesign": {
+      "name": "CGR-TopoDesign",
+      "geometry": "CGR-TopoDesign",
+      "threshold_mode": "H-CGR",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "205/641",
+          "-335/862"
+        ],
+        [
+          "397/976",
+          "183/452"
+        ],
+        [
+          "-471/971",
+          "-14/99"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-49/321",
+          "45/71"
+        ],
+        [
+          "-1",
+          "-1"
+        ]
+      ],
+      "thresholds": [
+        "21/44",
+        "61/71",
+        "22/45",
+        "35/19",
+        "24/49",
+        "241183307/130879980"
+      ],
+      "budget": "6",
+      "provisional": false
+    }
+  },
+  "hertz_analytical_sweep": {
+    "a=0": {
+      "UG-U": {
+        "spatial_collision_rate": 0.021277,
+        "spatial_collisions": "12/564"
+      },
+      "BIO-H": {
+        "spatial_collision_rate": 0.131206,
+        "spatial_collisions": "74/564"
+      },
+      "B1-Dopt": {
+        "spatial_collision_rate": 0.35461,
+        "spatial_collisions": "200/564"
+      },
+      "CGR-TopoDesign": {
+        "spatial_collision_rate": 0.0,
+        "spatial_collisions": "0/564"
+      }
+    },
+    "a=1/5": {
+      "UG-U": {
+        "spatial_collision_rate": 0.021277,
+        "spatial_collisions": "12/564"
+      },
+      "BIO-H": {
+        "spatial_collision_rate": 0.131206,
+        "spatial_collisions": "74/564"
+      },
+      "B1-Dopt": {
+        "spatial_collision_rate": 0.35461,
+        "spatial_collisions": "200/564"
+      },
+      "CGR-TopoDesign": {
+        "spatial_collision_rate": 0.0,
+        "spatial_collisions": "0/564"
+      }
+    },
+    "a=2/5": {
+      "UG-U": {
+        "spatial_collision_rate": 0.060284,
+        "spatial_collisions": "34/564"
+      },
+      "BIO-H": {
+        "spatial_collision_rate": 0.131206,
+        "spatial_collisions": "74/564"
+      },
+      "B1-Dopt": {
+        "spatial_collision_rate": 0.35461,
+        "spatial_collisions": "200/564"
+      },
+      "CGR-TopoDesign": {
+        "spatial_collision_rate": 0.0,
+        "spatial_collisions": "0/564"
+      }
+    },
+    "a=3/5": {
+      "UG-U": {
+        "spatial_collision_rate": 0.060284,
+        "spatial_collisions": "34/564"
+      },
+      "BIO-H": {
+        "spatial_collision_rate": 0.131206,
+        "spatial_collisions": "74/564"
+      },
+      "B1-Dopt": {
+        "spatial_collision_rate": 0.35461,
+        "spatial_collisions": "200/564"
+      },
+      "CGR-TopoDesign": {
+        "spatial_collision_rate": 0.0,
+        "spatial_collisions": "0/564"
+      }
+    }
+  },
+  "hertz_cross_scale_witnesses": {
+    "W1_cross_scale_spatial_force": {
+      "load_A": {
+        "F": "5",
+        "c": [
+          "-3/5",
+          "0"
+        ],
+        "a": "3/5"
+      },
+      "load_B": {
+        "F": "7",
+        "c": [
+          "3/5",
+          "0"
+        ],
+        "a": "1/5"
+      },
+      "d2": "36/25",
+      "force_diff": "2",
+      "readouts": {
+        "UG-U": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "linf_float": 0.0,
+          "status": "COLLISION"
+        },
+        "BIO-H": {
+          "y_A": [
+            "1",
+            "2422699511876105/2833833185196208",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "411133673320103/2833833185196208",
+          "linf_float": 0.14508,
+          "status": "SEPARATED"
+        },
+        "B1-Dopt": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "linf_float": 0.0,
+          "status": "COLLISION"
+        },
+        "CGR-TopoDesign": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "56633304991545973/93413244238304760",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "585014535430834061126189/700887481148776507655514"
+          ],
+          "linf": "36779939246758787/93413244238304760",
+          "linf_float": 0.393734,
+          "status": "SEPARATED"
+        }
+      }
+    },
+    "W2_same_center_large_vs_small": {
+      "load_A": {
+        "F": "3",
+        "c": [
+          "0",
+          "0"
+        ],
+        "a": "3/5"
+      },
+      "load_B": {
+        "F": "5",
+        "c": [
+          "0",
+          "0"
+        ],
+        "a": "0"
+      },
+      "d2": "0",
+      "force_diff": "2",
+      "readouts": {
+        "UG-U": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "linf_float": 0.0,
+          "status": "COLLISION"
+        },
+        "BIO-H": {
+          "y_A": [
+            "1",
+            "808896635679/907456431700",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "98559796021/907456431700",
+          "linf_float": 0.108611,
+          "status": "SEPARATED"
+        },
+        "B1-Dopt": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "linf": "0",
+          "linf_float": 0.0,
+          "status": "COLLISION"
+        },
+        "CGR-TopoDesign": {
+          "y_A": [
+            "1",
+            "1",
+            "1",
+            "496964259110239/900208116272850",
+            "1",
+            "1481947420666732698/2685407179603295947"
+          ],
+          "y_B": [
+            "1",
+            "1",
+            "1",
+            "19/21",
+            "1",
+            "218133300/241183307"
+          ],
+          "linf": "317509750850911/900208116272850",
+          "linf_float": 0.352707,
+          "status": "SEPARATED"
+        }
+      }
+    }
+  },
+  "fem_hertz_benchmark": {
+    "H_over_pitch": "1/2",
+    "force_balance": {
+      "passed": true,
+      "rel_err_z": 1.1102230246251565e-15,
+      "rel_err_l2": 1.1581627662631593e-15
+    },
+    "per_radius_collision_rates": {
+      "a=0": {
+        "UG-U": {
+          "spatial_collision_rate": 0.308889,
+          "spatial_collisions": "139/450"
+        },
+        "BIO-H": {
+          "spatial_collision_rate": 0.057778,
+          "spatial_collisions": "26/450"
+        },
+        "B1-Dopt": {
+          "spatial_collision_rate": 0.062222,
+          "spatial_collisions": "28/450"
+        },
+        "CGR-TopoDesign": {
+          "spatial_collision_rate": 0.013333,
+          "spatial_collisions": "6/450"
+        }
+      },
+      "a=1/5": {
+        "UG-U": {
+          "spatial_collision_rate": 0.308889,
+          "spatial_collisions": "139/450"
+        },
+        "BIO-H": {
+          "spatial_collision_rate": 0.115556,
+          "spatial_collisions": "52/450"
+        },
+        "B1-Dopt": {
+          "spatial_collision_rate": 0.062222,
+          "spatial_collisions": "28/450"
+        },
+        "CGR-TopoDesign": {
+          "spatial_collision_rate": 0.026667,
+          "spatial_collisions": "12/450"
+        }
+      },
+      "a=2/5": {
+        "UG-U": {
+          "spatial_collision_rate": 0.153333,
+          "spatial_collisions": "69/450"
+        },
+        "BIO-H": {
+          "spatial_collision_rate": 0.013333,
+          "spatial_collisions": "6/450"
+        },
+        "B1-Dopt": {
+          "spatial_collision_rate": 0.048889,
+          "spatial_collisions": "22/450"
+        },
+        "CGR-TopoDesign": {
+          "spatial_collision_rate": 0.026667,
+          "spatial_collisions": "12/450"
+        }
+      },
+      "a=3/5": {
+        "UG-U": {
+          "spatial_collision_rate": 0.122222,
+          "spatial_collisions": "55/450"
+        },
+        "BIO-H": {
+          "spatial_collision_rate": 0.008889,
+          "spatial_collisions": "4/450"
+        },
+        "B1-Dopt": {
+          "spatial_collision_rate": 0.02,
+          "spatial_collisions": "9/450"
+        },
+        "CGR-TopoDesign": {
+          "spatial_collision_rate": 0.004444,
+          "spatial_collisions": "2/450"
+        }
+      }
+    },
+    "cross_scale_witness_fem": {
+      "UG-U": {
+        "linf": 0.023881,
+        "status": "COLLISION"
+      },
+      "BIO-H": {
+        "linf": 1.007617,
+        "status": "SEPARATED"
+      },
+      "B1-Dopt": {
+        "linf": 1.027149,
+        "status": "SEPARATED"
+      },
+      "CGR-TopoDesign": {
+        "linf": 1.091824,
+        "status": "SEPARATED"
+      }
+    }
+  },
+  "fault_tolerance_k1": {
+    "UG-U": {
+      "nominal_collision_rate": 0.021277,
+      "worst_single_channel_collision_rate": 0.056738,
+      "worst_channel_idx_collision": 0,
+      "adversarial_k1_pair_collision_rate": 0.163121,
+      "per_channel_collision_rates": [
+        0.056738,
+        0.021277,
+        0.056738,
+        0.056738,
+        0.021277,
+        0.056738
+      ],
+      "nominal_tpd_rate": 0.416667,
+      "worst_single_channel_tpd_rate": 0.333333,
+      "worst_channel_idx_tpd": 1,
+      "tpd_retention_ratio": 0.799999,
+      "adversarial_k1_tpd_rate": 0.25,
+      "per_channel_tpd_rates": [
+        0.416667,
+        0.333333,
+        0.416667,
+        0.416667,
+        0.333333,
+        0.416667
+      ]
+    },
+    "BIO-H": {
+      "nominal_collision_rate": 0.131206,
+      "worst_single_channel_collision_rate": 0.37234,
+      "worst_channel_idx_collision": 1,
+      "adversarial_k1_pair_collision_rate": 0.374113,
+      "per_channel_collision_rates": [
+        0.131206,
+        0.37234,
+        0.131206,
+        0.131206,
+        0.131206,
+        0.132979
+      ],
+      "nominal_tpd_rate": 0.666667,
+      "worst_single_channel_tpd_rate": 0.625,
+      "worst_channel_idx_tpd": 4,
+      "tpd_retention_ratio": 0.9375,
+      "adversarial_k1_tpd_rate": 0.583333,
+      "per_channel_tpd_rates": [
+        0.666667,
+        0.666667,
+        0.666667,
+        0.666667,
+        0.625,
+        0.625
+      ]
+    },
+    "B1-Dopt": {
+      "nominal_collision_rate": 0.35461,
+      "worst_single_channel_collision_rate": 0.361702,
+      "worst_channel_idx_collision": 0,
+      "adversarial_k1_pair_collision_rate": 0.382979,
+      "per_channel_collision_rates": [
+        0.361702,
+        0.361702,
+        0.35461,
+        0.361702,
+        0.35461,
+        0.361702
+      ],
+      "nominal_tpd_rate": 0.666667,
+      "worst_single_channel_tpd_rate": 0.666667,
+      "worst_channel_idx_tpd": 0,
+      "tpd_retention_ratio": 1.000001,
+      "adversarial_k1_tpd_rate": 0.666667,
+      "per_channel_tpd_rates": [
+        0.666667,
+        0.666667,
+        0.666667,
+        0.666667,
+        0.666667,
+        0.666667
+      ]
+    },
+    "CGR-TopoDesign": {
+      "nominal_collision_rate": 0.0,
+      "worst_single_channel_collision_rate": 0.046099,
+      "worst_channel_idx_collision": 3,
+      "adversarial_k1_pair_collision_rate": 0.076241,
+      "per_channel_collision_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.046099,
+        0.0,
+        0.030142
+      ],
+      "nominal_tpd_rate": 0.666667,
+      "worst_single_channel_tpd_rate": 0.208333,
+      "worst_channel_idx_tpd": 1,
+      "tpd_retention_ratio": 0.312499,
+      "adversarial_k1_tpd_rate": 0.041667,
+      "per_channel_tpd_rates": [
+        0.666667,
+        0.208333,
+        0.666667,
+        0.666667,
+        0.5,
+        0.666667
+      ]
+    }
+  },
+  "exact_k1_fault_witness": {
+    "F": "5",
+    "c_A": [
+      "-3/5",
+      "0"
+    ],
+    "c_B": [
+      "3/5",
+      "0"
+    ],
+    "d2": "36/25",
+    "readouts": {
+      "UG-U": {
+        "nominal_linf": "0",
+        "worst_k1_linf": "0",
+        "worst_k1_linf_float": 0.0,
+        "worst_fault_channel": 0,
+        "worst_k1_status": "COLLISION",
+        "per_channel_fault_linf": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dropout_equals_stuck1": true
+      },
+      "BIO-H": {
+        "nominal_linf": "23/148",
+        "worst_k1_linf": "0",
+        "worst_k1_linf_float": 0.0,
+        "worst_fault_channel": 1,
+        "worst_k1_status": "COLLISION",
+        "per_channel_fault_linf": [
+          "23/148",
+          "0",
+          "23/148",
+          "23/148",
+          "23/148",
+          "23/148"
+        ],
+        "dropout_equals_stuck1": true
+      },
+      "B1-Dopt": {
+        "nominal_linf": "0",
+        "worst_k1_linf": "0",
+        "worst_k1_linf_float": 0.0,
+        "worst_fault_channel": 0,
+        "worst_k1_status": "COLLISION",
+        "per_channel_fault_linf": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dropout_equals_stuck1": true
+      },
+      "CGR-TopoDesign": {
+        "nominal_linf": "97674557/241183307",
+        "worst_k1_linf": "17/42",
+        "worst_k1_linf_float": 0.404762,
+        "worst_fault_channel": 5,
+        "worst_k1_status": "SEPARATED",
+        "per_channel_fault_linf": [
+          "97674557/241183307",
+          "97674557/241183307",
+          "97674557/241183307",
+          "97674557/241183307",
+          "97674557/241183307",
+          "17/42"
+        ],
+        "dropout_equals_stuck1": true
+      }
+    }
+  },
+  "exact_verified": false
+}

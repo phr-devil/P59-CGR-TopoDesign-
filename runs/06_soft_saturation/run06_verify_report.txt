@@ -1,0 +1,16 @@
+================================================================================
+P59 v2.0 (Run06) — verify_run06.py Exact Rational Audit (stdlib Fraction only)
+================================================================================
+[PASS] Config UG-U            | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config BIO-H           | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config B1-Dopt         | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Config CGR-TopoDesign  | N=6, in_[-1,1]^2=True, sum(T)=6
+[PASS] Envelope (canonical, M=7) | eps_env=2/45, delta_soft=29/450, 2*delta_soft=29/225, soundness_202pts=True
+[PASS] Envelope (refined, M=17) | eps_env=1/72, delta_soft=61/1800, 2*delta_soft=61/900, soundness_202pts=True
+[PASS] Witness F=10 (d2=36/25) | UG-U=0.1356(SEP) | B1-Dopt=0.0867(SEP) | BIO-H=0.1997(SEP) | CGR-TopoDesign=0.1719(SEP)
+[PASS] Witness F=30 (d2=36/25) | UG-U=0.0648(SEP) | B1-Dopt=0.0351(COL) | BIO-H=0.1000(SEP) | CGR-TopoDesign=0.1017(SEP)
+[PASS] Witness F=60 (d2=36/25) | UG-U=0.0359(COL) | B1-Dopt=0.0185(COL) | BIO-H=0.0563(SEP) | CGR-TopoDesign=0.0606(SEP)
+
+OVERALL RUN06 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+================================================================================
