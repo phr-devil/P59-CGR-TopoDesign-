@@ -1,0 +1,200 @@
+{
+  "project": "P59 — CGR-TopoDesign: Physical Saturation Limits, Continuous BnB Certification & Task-Driven Tactile Co-Design",
+  "manuscript_id": "P59",
+  "repository_url": "https://github.com/phr-devil/P59-CGR-TopoDesign-.git",
+  "source_version": {
+    "current_main": "v3.0",
+    "historical_baseline": "v2.0 (read-only reference)"
+  },
+  "git_baseline_commit": "80801c4",
+  "entrypoints": {
+    "readme": "README.md",
+    "agents_guide": "AGENTS.md",
+    "manifest": "manifest.json",
+    "docs": {
+      "ai_writing_prompt": "docs/00_AI_WRITING_PROMPT.md",
+      "paper_outline_and_figures": "docs/01_PAPER_OUTLINE_AND_FIGURES.md",
+      "theory_and_boundaries": "docs/02_THEORY_AND_BOUNDARIES.md",
+      "verified_data_master": "docs/03_VERIFIED_DATA_MASTER.md",
+      "collaboration_checkpoints": "docs/04_COLLABORATION_CHECKPOINTS.md",
+      "algorithms_and_plotting_map": "docs/05_ALGORITHMS_AND_PLOTTING_MAP.md"
+    }
+  },
+  "theory": {
+    "v3_current": "theory/THEORY_FREEZE_v3.0.md",
+    "v1_v2_historical": [
+      "theory/THEORY_FREEZE_v1.0.md",
+      "theory/T01_handoff.md",
+      "theory/T02_handoff.md",
+      "theory/T03_handoff.md"
+    ],
+    "consolidated_proofs_and_boundaries": "docs/02_THEORY_AND_BOUNDARIES.md"
+  },
+  "algorithms": {
+    "core_library": {
+      "schemas": "src/schemas.py",
+      "exact_certifier": "src/verify_cert.py",
+      "spatial_topology": "src/spatial_topology.py",
+      "lp_collision_cert": "src/collision_cert.py",
+      "fem_3d_elastic_kernel": "src/elastic_kernel.py",
+      "baselines_2x2_and_fisher": "src/baselines.py"
+    },
+    "v3_studies": {
+      "run09_fem_physics_and_local_cert": "runs/09_v3_fem_physics/study_run09.py",
+      "run10_min_spacing_and_continuous_bnb": "runs/10_v3_continuous_bnb/study_run10.py",
+      "run11_deprioritized_emergence_ablation": "runs/11_v3_emergence_ablation/study_run11.py",
+      "run12_strong_baselines_matrix": "runs/12_v3_strong_baselines/study_run12.py"
+    },
+    "v2_historical_studies": {
+      "run01_t01": "runs/01_t01_regression/study_t01.py",
+      "run04_ablation_and_fem": "runs/04_ablation_and_baselines/study_run04.py",
+      "run05_cgr_n6": "runs/05_cgr_topodesign/study_run05.py",
+      "run06_soft_saturation": "runs/06_soft_saturation/study_run06.py",
+      "run07_hertz_and_fault": "runs/07_hertz_and_fault/study_run07.py",
+      "run08_scale_n16_n36": "runs/08_scale_bio_emergence/study_run08.py"
+    }
+  },
+  "plotting_scripts": {
+    "v3_main_figures": {
+      "script": "runs/12_v3_strong_baselines/export_v3_assets.py",
+      "outputs_dir": "artifacts/figures_v3",
+      "figures": {
+        "fig1_v3": {
+          "files": [
+            "artifacts/figures_v3/fig1_v3_theory_and_tight_cert.pdf",
+            "artifacts/figures_v3/fig1_v3_theory_and_tight_cert.png"
+          ],
+          "function": "make_fig1_v3",
+          "inputs": ["runs/09_v3_fem_physics/run09_results.json"]
+        },
+        "fig2_v3": {
+          "files": [
+            "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.pdf",
+            "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.png"
+          ],
+          "function": "make_fig2_v3",
+          "inputs": ["runs/09_v3_fem_physics/run09_results.json"]
+        },
+        "fig3_v3": {
+          "files": [
+            "artifacts/figures_v3/fig3_v3_bnb_continuous_cert.pdf",
+            "artifacts/figures_v3/fig3_v3_bnb_continuous_cert.png"
+          ],
+          "function": "make_fig3_v3",
+          "inputs": ["runs/10_v3_continuous_bnb/run10_results.json"]
+        },
+        "fig4_v3": {
+          "files": [
+            "artifacts/figures_v3/fig4_v3_emergence_deprioritized.pdf",
+            "artifacts/figures_v3/fig4_v3_emergence_deprioritized.png"
+          ],
+          "function": "make_fig4_v3",
+          "inputs": ["runs/11_v3_emergence_ablation/run11_results.json"]
+        },
+        "fig5_v3": {
+          "files": [
+            "artifacts/figures_v3/fig5_v3_strong_baselines_matrix.pdf",
+            "artifacts/figures_v3/fig5_v3_strong_baselines_matrix.png"
+          ],
+          "function": "make_fig5_v3",
+          "inputs": ["runs/12_v3_strong_baselines/run12_results.json"]
+        }
+      }
+    },
+    "v2_si_figures": {
+      "fig1_to_fig3_script": "runs/05_cgr_topodesign/export_paper_assets.py",
+      "fig4_to_fig5_script": "runs/08_scale_bio_emergence/export_v2_assets.py",
+      "outputs_dir": "artifacts/figures"
+    }
+  },
+  "results": {
+    "v3_frozen_manifest": "artifacts/FREEZE_MANIFEST_v3.json",
+    "v2_frozen_manifest": "artifacts/FREEZE_MANIFEST.json",
+    "v3_json": {
+      "run09": "runs/09_v3_fem_physics/run09_results.json",
+      "run10": "runs/10_v3_continuous_bnb/run10_results.json",
+      "run11": "runs/11_v3_emergence_ablation/run11_results.json",
+      "run12": "runs/12_v3_strong_baselines/run12_results.json"
+    },
+    "v2_json": {
+      "run01": "runs/01_t01_regression/t01_results.json",
+      "run02": "runs/02_t02_spatial/t02_report.json",
+      "run03": "runs/03_t03_tpd/t03_report.json",
+      "run04": "runs/04_ablation_and_baselines/run04_results.json",
+      "run05": "runs/05_cgr_topodesign/run05_cgr_results.json",
+      "run06": "runs/06_soft_saturation/run06_results.json",
+      "run07": "runs/07_hertz_and_fault/run07_results.json",
+      "run08": "runs/08_scale_bio_emergence/run08_results.json"
+    }
+  },
+  "replication": {
+    "tier1_zero_dep_v3_cmd": "python verify_all_v3.py",
+    "tier1_zero_dep_v2_cmd": "python verify_all.py",
+    "tier1_verifier_scripts_v3": [
+      "runs/09_v3_fem_physics/verify_run09.py",
+      "runs/10_v3_continuous_bnb/verify_run10.py",
+      "runs/11_v3_emergence_ablation/verify_run11.py",
+      "runs/12_v3_strong_baselines/verify_run12.py"
+    ],
+    "tier2_requirements": "requirements.txt",
+    "license": "LICENSE"
+  },
+  "claim_evidence_index": [
+    {
+      "claim_id": "C1_constant_rank_and_minimax_nogo",
+      "summary": "Constant-rank active-set deficiency induces zero-noise indistinguishability fibers (explicit Lorentzian curve y_1 == 1/5) and exact minimax force lower bounds.",
+      "theorem": "THEORY_FREEZE_v3.0.md Theorem 1",
+      "code": ["src/verify_cert.py", "runs/01_t01_regression/verify_t01.py"],
+      "run_id": "Run01",
+      "json_source": "runs/01_t01_regression/t01_results.json -> cases",
+      "figures": ["artifacts/figures_v3/fig1_v3_theory_and_tight_cert.png", "artifacts/figures/fig1_t01_minimax_and_b1_breakdown.png"]
+    },
+    {
+      "claim_id": "C2_fem_clipped_multiphysics_and_local_cert",
+      "summary": "Rectified 3D FEM (a_reg=0.30) converges across 3 meshes, exposes 7.3x eps_zz and 27.8x sigma_zz thick-layer attenuation under unified calibration, and replaces vacuous global bounds (0%) with clamped-contraction local certificates (24.2%-29.8%, CGR 9.6%, 6/6 exact witnesses).",
+      "theorem": "THEORY_FREEZE_v3.0.md Theorem 3",
+      "code": ["runs/09_v3_fem_physics/study_run09.py", "runs/09_v3_fem_physics/verify_run09.py"],
+      "run_id": "Run09",
+      "json_source": "runs/09_v3_fem_physics/run09_results.json -> {mesh_convergence_hp05, unified_ref_thickness_sweep, clamped_contraction_local_cert}",
+      "figures": ["artifacts/figures_v3/fig1_v3_theory_and_tight_cert.png", "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.png"]
+    },
+    {
+      "claim_id": "C3_manufacturable_dmin_and_fixed_load_continuous_bnb",
+      "summary": "With hard d_min=0.25 and r_sens=0.05, CGR-16-v3 and CGR-36-v3 achieve 0.00% fixed-load continuous quadtree BnB collisions (h_min=1/128, exact vol4=17/2 replayed in Fraction) and 0 collisions on 1,412,040 dense-grid pairs.",
+      "theorem": "THEORY_FREEZE_v3.0.md Theorem 2",
+      "code": ["runs/10_v3_continuous_bnb/study_run10.py", "runs/10_v3_continuous_bnb/verify_run10.py"],
+      "run_id": "Run10",
+      "json_source": "runs/10_v3_continuous_bnb/run10_results.json -> {d_min_ablation_N16, certified_models}",
+      "figures": ["artifacts/figures_v3/fig3_v3_bnb_continuous_cert.png"]
+    },
+    {
+      "claim_id": "C4_task_and_physics_driven_foveation_and_multitier",
+      "summary": "Across 4 task distributions x 5 seeds (dual-load TPD F_total=0.5/1.0), boundaries + saturation alone induce multi-tier thresholds (Tmax/Tmin=5.14+-1.85 at N=36) under Uniform-Task, Off-Center-Hotspot relocates density to (0.4,0.3), and Linear-No-Sat fails (44.7%-49.0% Hard F=5 BnB col).",
+      "theorem": "THEORY_FREEZE_v3.0.md Theorem 4",
+      "code": ["runs/11_v3_emergence_ablation/study_run11.py", "runs/11_v3_emergence_ablation/verify_run11.py"],
+      "run_id": "Run11",
+      "json_source": "runs/11_v3_emergence_ablation/run11_results.json -> scales",
+      "figures": ["artifacts/figures_v3/fig4_v3_emergence_deprioritized.png"]
+    },
+    {
+      "claim_id": "C5_strong_baselines_and_factor_ablation",
+      "summary": "Against 6 strong baselines (N=16, d_min=0.25), Opt-X+Uniform-T (76.8%), Robust-Eopt (81.4%), and Diff-Evolution (60.2%/55.4%) fail continuous BnB; CGR-16-v3 achieves 0.00% Hard & Soft BnB with balanced dual-load TPD (75.0%/77.8%).",
+      "theorem": "THEORY_FREEZE_v3.0.md Theorem 4",
+      "code": ["runs/12_v3_strong_baselines/study_run12.py", "runs/12_v3_strong_baselines/verify_run12.py"],
+      "run_id": "Run12",
+      "json_source": "runs/12_v3_strong_baselines/run12_results.json -> methods",
+      "figures": ["artifacts/figures_v3/fig5_v3_strong_baselines_matrix.png"]
+    }
+  ],
+  "external_dependencies": {
+    "tier1_verification": "Python 3.10+ standard library only (zero third-party packages)",
+    "tier2_recomputation": ["numpy>=1.24.0", "scipy>=1.10.0", "scikit-fem>=9.0.0", "matplotlib>=3.7.0"]
+  },
+  "known_gaps_and_boundaries": [
+    "Fixed-load continuous BnB certifies D_sep at each fixed load F; joint unknown-(F_A, c_A, F_B, c_B) cross-load certification remains future work.",
+    "Single-channel k=1 fault tolerance assumes a fixed same unknown faulty channel (d_(k+1) > 2*delta), not adversarial independent two-hypothesis substitution (d_(2k+1)).",
+    "Quasi-static 3D linear isotropic elasticity (nu=0.45, normal indentation, a_reg=0.30); no physical hardware fabrication, viscoelastic hysteresis, or tangential shear slip.",
+    "Thick elastomers (H/pitch >= 1.5) strongly attenuate eps_zz (7.3x) and sigma_zz (27.8x) under unified calibration; inward clustering trades peripheral corner sensitivity.",
+    "Emergent layouts reflect task- and physics-driven foveation and multi-tier dynamic-range allocation; biological SA1/RA1 temporal-adaptation cell classes are not modeled."
+  ]
+}
