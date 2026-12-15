@@ -1,0 +1,1825 @@
+{
+  "contract": "P59_v3.0_Run09_FEMPhysicsAndLocalCert",
+  "timestamp": "2026-12-02T13:53:36",
+  "elapsed_s": 99.708,
+  "readout_model": "y = clip(F * K / T, 0, 1)",
+  "configs": {
+    "UG-U": {
+      "name": "UG-U",
+      "geometry": "UG-6",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "BIO-H": {
+      "name": "BIO-H",
+      "geometry": "BIO-6",
+      "threshold_mode": "H",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4/5",
+          "0"
+        ],
+        [
+          "2/5",
+          "4/5"
+        ],
+        [
+          "-2/5",
+          "4/5"
+        ],
+        [
+          "-4/5",
+          "0"
+        ],
+        [
+          "0",
+          "-4/5"
+        ]
+      ],
+      "thresholds": [
+        "4/5",
+        "2",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "B1-Dopt": {
+      "name": "B1-Dopt",
+      "geometry": "B1-Dopt",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "41/84",
+          "108/557"
+        ],
+        [
+          "-59/776",
+          "-79/152"
+        ],
+        [
+          "241/585",
+          "-169/519"
+        ],
+        [
+          "72/947",
+          "79/152"
+        ],
+        [
+          "-241/585",
+          "183/562"
+        ],
+        [
+          "-41/84",
+          "-108/557"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "CGR-TopoDesign": {
+      "name": "CGR-TopoDesign",
+      "geometry": "CGR-TopoDesign",
+      "threshold_mode": "H-CGR",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "205/641",
+          "-335/862"
+        ],
+        [
+          "397/976",
+          "183/452"
+        ],
+        [
+          "-471/971",
+          "-14/99"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-49/321",
+          "45/71"
+        ],
+        [
+          "-1",
+          "-1"
+        ]
+      ],
+      "thresholds": [
+        "21/44",
+        "61/71",
+        "22/45",
+        "35/19",
+        "24/49",
+        "241183307/130879980"
+      ],
+      "budget": "6",
+      "provisional": false
+    }
+  },
+  "mesh_convergence_hp05": {
+    "levels": {
+      "Coarse": {
+        "mesh_shape": [
+          8,
+          8,
+          2
+        ],
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 1.1102230246251565e-15,
+          "rel_err_l2": 1.2629277057742057e-15,
+          "n_elements": 128,
+          "n_dofs": 729
+        },
+        "peaks": {
+          "uz": 0.000950552,
+          "eps_zz": 0.190110329,
+          "sigma_zz": 52463.612929133
+        },
+        "uz_layouts": {
+          "UG-U": {
+            "spatial_collision_rate": 0.126667,
+            "spatial_collisions": "57/450",
+            "tpd_resolution_rate": 0.208333,
+            "tpd_resolved": "5/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "BIO-H": {
+            "spatial_collision_rate": 0.006667,
+            "spatial_collisions": "3/450",
+            "tpd_resolution_rate": 1.0,
+            "tpd_resolved": "24/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "B1-Dopt": {
+            "spatial_collision_rate": 0.0,
+            "spatial_collisions": "0/450",
+            "tpd_resolution_rate": 1.0,
+            "tpd_resolved": "24/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "CGR-TopoDesign": {
+            "spatial_collision_rate": 0.0,
+            "spatial_collisions": "0/450",
+            "tpd_resolution_rate": 0.958333,
+            "tpd_resolved": "23/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          }
+        }
+      },
+      "Medium": {
+        "mesh_shape": [
+          12,
+          12,
+          3
+        ],
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 8.215650382226158e-15,
+          "rel_err_l2": 8.219727410735036e-15,
+          "n_elements": 432,
+          "n_dofs": 2028
+        },
+        "peaks": {
+          "uz": 0.001377669,
+          "eps_zz": 0.286455407,
+          "sigma_zz": 55058.114689088
+        },
+        "uz_layouts": {
+          "UG-U": {
+            "spatial_collision_rate": 0.22,
+            "spatial_collisions": "99/450",
+            "tpd_resolution_rate": 0.083333,
+            "tpd_resolved": "2/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "BIO-H": {
+            "spatial_collision_rate": 0.008889,
+            "spatial_collisions": "4/450",
+            "tpd_resolution_rate": 0.708333,
+            "tpd_resolved": "17/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "B1-Dopt": {
+            "spatial_collision_rate": 0.044444,
+            "spatial_collisions": "20/450",
+            "tpd_resolution_rate": 1.0,
+            "tpd_resolved": "24/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "CGR-TopoDesign": {
+            "spatial_collision_rate": 0.033333,
+            "spatial_collisions": "15/450",
+            "tpd_resolution_rate": 0.833333,
+            "tpd_resolved": "20/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          }
+        }
+      },
+      "Fine": {
+        "mesh_shape": [
+          16,
+          16,
+          4
+        ],
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 4.440892098500626e-15,
+          "rel_err_l2": 4.499143706027582e-15,
+          "n_elements": 1024,
+          "n_dofs": 4335
+        },
+        "peaks": {
+          "uz": 0.001607512,
+          "eps_zz": 0.345558,
+          "sigma_zz": 51461.996139647
+        },
+        "uz_layouts": {
+          "UG-U": {
+            "spatial_collision_rate": 0.3,
+            "spatial_collisions": "135/450",
+            "tpd_resolution_rate": 0.083333,
+            "tpd_resolved": "2/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "BIO-H": {
+            "spatial_collision_rate": 0.086667,
+            "spatial_collisions": "39/450",
+            "tpd_resolution_rate": 0.625,
+            "tpd_resolved": "15/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "B1-Dopt": {
+            "spatial_collision_rate": 0.033333,
+            "spatial_collisions": "15/450",
+            "tpd_resolution_rate": 1.0,
+            "tpd_resolved": "24/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          },
+          "CGR-TopoDesign": {
+            "spatial_collision_rate": 0.024444,
+            "spatial_collisions": "11/450",
+            "tpd_resolution_rate": 0.875,
+            "tpd_resolved": "21/24",
+            "readout_range": [
+              0.0,
+              1.0
+            ],
+            "max_pair_linf": 1.0
+          }
+        }
+      }
+    },
+    "kernel_max_diff_coarse_vs_fine": 0.184969,
+    "kernel_max_diff_medium_vs_fine": 0.136912
+  },
+  "hertz_clipped_fem_hp05": {
+    "W1_cross_scale_spatial_force": {
+      "UG-U": {
+        "y_A_clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "y_B_clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 0.0,
+        "status": "COLLISION",
+        "in_unit_interval": true
+      },
+      "BIO-H": {
+        "y_A_clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "y_B_clipped": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 1.0,
+        "status": "SEPARATED",
+        "in_unit_interval": true
+      },
+      "B1-Dopt": {
+        "y_A_clipped": [
+          0.0,
+          0.134007,
+          0.0,
+          0.0,
+          0.54218,
+          0.889484
+        ],
+        "y_B_clipped": [
+          1.0,
+          0.0,
+          0.679715,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 1.0,
+        "status": "SEPARATED",
+        "in_unit_interval": true
+      },
+      "CGR-TopoDesign": {
+        "y_A_clipped": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.226701,
+          0.0
+        ],
+        "y_B_clipped": [
+          0.604865,
+          0.357817,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 1.0,
+        "status": "SEPARATED",
+        "in_unit_interval": true
+      }
+    },
+    "W2_same_center_large_vs_small": {
+      "UG-U": {
+        "y_A_clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "y_B_clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 0.0,
+        "status": "COLLISION",
+        "in_unit_interval": true
+      },
+      "BIO-H": {
+        "y_A_clipped": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "y_B_clipped": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 0.0,
+        "status": "COLLISION",
+        "in_unit_interval": true
+      },
+      "B1-Dopt": {
+        "y_A_clipped": [
+          0.172194,
+          0.099902,
+          0.196962,
+          0.099902,
+          0.196963,
+          0.172194
+        ],
+        "y_B_clipped": [
+          0.0,
+          0.0,
+          0.179676,
+          0.0,
+          0.179681,
+          0.0
+        ],
+        "linf": 0.172194,
+        "status": "SEPARATED",
+        "in_unit_interval": true
+      },
+      "CGR-TopoDesign": {
+        "y_A_clipped": [
+          0.432923,
+          0.2033,
+          0.321838,
+          0.0,
+          0.097149,
+          0.0
+        ],
+        "y_B_clipped": [
+          0.532326,
+          0.092695,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linf": 0.321838,
+        "status": "SEPARATED",
+        "in_unit_interval": true
+      }
+    }
+  },
+  "unified_ref_thickness_sweep": {
+    "reference_H_over_pitch": "1/4",
+    "reference_peaks": {
+      "uz": 0.0008486837567591068,
+      "eps_zz": 0.33947350270364274,
+      "sigma_zz": 101016.07398374673
+    },
+    "levels": [
+      {
+        "H_over_pitch": "1/4",
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 4.440892098500626e-15,
+          "rel_err_l2": 4.554366087114377e-15,
+          "n_elements": 288,
+          "n_dofs": 1521
+        },
+        "observables": {
+          "uz": {
+            "peak_raw": 0.0008486837567591068,
+            "peak_ratio_vs_hp025": 1.0,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.46,
+                "spatial_collisions": "207/450",
+                "tpd_resolution_rate": 0.083333,
+                "tpd_resolved": "2/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.146667,
+                "spatial_collisions": "66/450",
+                "tpd_resolution_rate": 0.666667,
+                "tpd_resolved": "16/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.095556,
+                "spatial_collisions": "43/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.104444,
+                "spatial_collisions": "47/450",
+                "tpd_resolution_rate": 0.833333,
+                "tpd_resolved": "20/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "eps_zz": {
+            "peak_raw": 0.33947350270364274,
+            "peak_ratio_vs_hp025": 1.0,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.46,
+                "spatial_collisions": "207/450",
+                "tpd_resolution_rate": 0.083333,
+                "tpd_resolved": "2/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.146667,
+                "spatial_collisions": "66/450",
+                "tpd_resolution_rate": 0.666667,
+                "tpd_resolved": "16/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.095556,
+                "spatial_collisions": "43/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.104444,
+                "spatial_collisions": "47/450",
+                "tpd_resolution_rate": 0.833333,
+                "tpd_resolved": "20/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "sigma_zz": {
+            "peak_raw": 101016.07398374673,
+            "peak_ratio_vs_hp025": 1.0,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.46,
+                "spatial_collisions": "207/450",
+                "tpd_resolution_rate": 0.083333,
+                "tpd_resolved": "2/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.146667,
+                "spatial_collisions": "66/450",
+                "tpd_resolution_rate": 0.75,
+                "tpd_resolved": "18/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.095556,
+                "spatial_collisions": "43/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.097778,
+                "spatial_collisions": "44/450",
+                "tpd_resolution_rate": 0.833333,
+                "tpd_resolved": "20/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "H_over_pitch": "1/2",
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 8.215650382226158e-15,
+          "rel_err_l2": 8.219727410735036e-15,
+          "n_elements": 432,
+          "n_dofs": 2028
+        },
+        "observables": {
+          "uz": {
+            "peak_raw": 0.0013776691168989608,
+            "peak_ratio_vs_hp025": 1.623301,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.22,
+                "spatial_collisions": "99/450",
+                "tpd_resolution_rate": 0.083333,
+                "tpd_resolved": "2/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.006667,
+                "spatial_collisions": "3/450",
+                "tpd_resolution_rate": 0.916667,
+                "tpd_resolved": "22/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.033333,
+                "spatial_collisions": "15/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.02,
+                "spatial_collisions": "9/450",
+                "tpd_resolution_rate": 0.916667,
+                "tpd_resolved": "22/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "eps_zz": {
+            "peak_raw": 0.2864554073806662,
+            "peak_ratio_vs_hp025": 0.843823,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.22,
+                "spatial_collisions": "99/450",
+                "tpd_resolution_rate": 0.083333,
+                "tpd_resolved": "2/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.008889,
+                "spatial_collisions": "4/450",
+                "tpd_resolution_rate": 0.708333,
+                "tpd_resolved": "17/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.044444,
+                "spatial_collisions": "20/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.04,
+                "spatial_collisions": "18/450",
+                "tpd_resolution_rate": 0.833333,
+                "tpd_resolved": "20/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "sigma_zz": {
+            "peak_raw": 55058.11468908811,
+            "peak_ratio_vs_hp025": 0.545043,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.22,
+                "spatial_collisions": "99/450",
+                "tpd_resolution_rate": 0.083333,
+                "tpd_resolved": "2/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.022222,
+                "spatial_collisions": "10/450",
+                "tpd_resolution_rate": 0.75,
+                "tpd_resolved": "18/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.064444,
+                "spatial_collisions": "29/450",
+                "tpd_resolution_rate": 0.833333,
+                "tpd_resolved": "20/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.031111,
+                "spatial_collisions": "14/450",
+                "tpd_resolution_rate": 0.833333,
+                "tpd_resolved": "20/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "H_over_pitch": "1",
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 8.881784197001252e-16,
+          "rel_err_l2": 1.2844453038610543e-15,
+          "n_elements": 576,
+          "n_dofs": 2535
+        },
+        "observables": {
+          "uz": {
+            "peak_raw": 0.001721013035155728,
+            "peak_ratio_vs_hp025": 2.027861,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.02,
+                "spatial_collisions": "9/450",
+                "tpd_resolution_rate": 0.416667,
+                "tpd_resolved": "10/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.002222,
+                "spatial_collisions": "1/450",
+                "tpd_resolution_rate": 0.875,
+                "tpd_resolved": "21/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.958333,
+                "tpd_resolved": "23/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "eps_zz": {
+            "peak_raw": 0.1589897697939298,
+            "peak_ratio_vs_hp025": 0.468342,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.086667,
+                "spatial_collisions": "39/450",
+                "tpd_resolution_rate": 0.125,
+                "tpd_resolved": "3/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.006667,
+                "spatial_collisions": "3/450",
+                "tpd_resolution_rate": 0.583333,
+                "tpd_resolved": "14/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.002222,
+                "spatial_collisions": "1/450",
+                "tpd_resolution_rate": 0.666667,
+                "tpd_resolved": "16/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.875,
+                "tpd_resolved": "21/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "sigma_zz": {
+            "peak_raw": 16939.287858976055,
+            "peak_ratio_vs_hp025": 0.167689,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.077778,
+                "spatial_collisions": "35/450",
+                "tpd_resolution_rate": 0.041667,
+                "tpd_resolved": "1/24",
+                "readout_range": [
+                  0.0,
+                  0.668732
+                ],
+                "max_pair_linf": 0.668732
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.004444,
+                "spatial_collisions": "2/450",
+                "tpd_resolution_rate": 0.416667,
+                "tpd_resolved": "10/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 0.997273
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.013333,
+                "spatial_collisions": "6/450",
+                "tpd_resolution_rate": 0.333333,
+                "tpd_resolved": "8/24",
+                "readout_range": [
+                  0.0,
+                  0.687547
+                ],
+                "max_pair_linf": 0.687547
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.541667,
+                "tpd_resolved": "13/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "H_over_pitch": "3/2",
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 1.5543122344752192e-15,
+          "rel_err_l2": 2.5203018840301046e-15,
+          "n_elements": 576,
+          "n_dofs": 2535
+        },
+        "observables": {
+          "uz": {
+            "peak_raw": 0.001793851149752398,
+            "peak_ratio_vs_hp025": 2.113686,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.5,
+                "tpd_resolved": "12/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.875,
+                "tpd_resolved": "21/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.958333,
+                "tpd_resolved": "23/24",
+                "readout_range": [
+                  0.00441,
+                  1.0
+                ],
+                "max_pair_linf": 0.99559
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.958333,
+                "tpd_resolved": "23/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "eps_zz": {
+            "peak_raw": 0.08485379276769488,
+            "peak_ratio_vs_hp025": 0.249957,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.022222,
+                "spatial_collisions": "10/450",
+                "tpd_resolution_rate": 0.125,
+                "tpd_resolved": "3/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.002222,
+                "spatial_collisions": "1/450",
+                "tpd_resolution_rate": 0.416667,
+                "tpd_resolved": "10/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.583333,
+                "tpd_resolved": "14/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.583333,
+                "tpd_resolved": "14/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "sigma_zz": {
+            "peak_raw": 6834.020198686071,
+            "peak_ratio_vs_hp025": 0.067653,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.091111,
+                "spatial_collisions": "41/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.0,
+                  0.318022
+                ],
+                "max_pair_linf": 0.318022
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.015556,
+                "spatial_collisions": "7/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.0,
+                  0.42283
+                ],
+                "max_pair_linf": 0.404747
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.066667,
+                "spatial_collisions": "30/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.000229,
+                  0.315502
+                ],
+                "max_pair_linf": 0.314357
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.004444,
+                "spatial_collisions": "2/450",
+                "tpd_resolution_rate": 0.166667,
+                "tpd_resolved": "4/24",
+                "readout_range": [
+                  0.0,
+                  0.663624
+                ],
+                "max_pair_linf": 0.660068
+              }
+            }
+          }
+        }
+      },
+      {
+        "H_over_pitch": "2",
+        "force_balance": {
+          "passed": true,
+          "rel_err_z": 6.661338147750939e-16,
+          "rel_err_l2": 1.6523348105712407e-15,
+          "n_elements": 576,
+          "n_dofs": 2535
+        },
+        "observables": {
+          "uz": {
+            "peak_raw": 0.001802439985207472,
+            "peak_ratio_vs_hp025": 2.123806,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.5,
+                "tpd_resolved": "12/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.875,
+                "tpd_resolved": "21/24",
+                "readout_range": [
+                  0.010376,
+                  1.0
+                ],
+                "max_pair_linf": 0.985591
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 1.0,
+                "tpd_resolved": "24/24",
+                "readout_range": [
+                  0.030439,
+                  1.0
+                ],
+                "max_pair_linf": 0.969561
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.958333,
+                "tpd_resolved": "23/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 1.0
+              }
+            }
+          },
+          "eps_zz": {
+            "peak_raw": 0.04666430838138655,
+            "peak_ratio_vs_hp025": 0.137461,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.015556,
+                "spatial_collisions": "7/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.0,
+                  0.708211
+                ],
+                "max_pair_linf": 0.706171
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.25,
+                "tpd_resolved": "6/24",
+                "readout_range": [
+                  0.000797,
+                  0.88153
+                ],
+                "max_pair_linf": 0.869918
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.25,
+                "tpd_resolved": "6/24",
+                "readout_range": [
+                  0.00354,
+                  0.67442
+                ],
+                "max_pair_linf": 0.656721
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.0,
+                "spatial_collisions": "0/450",
+                "tpd_resolution_rate": 0.625,
+                "tpd_resolved": "15/24",
+                "readout_range": [
+                  0.0,
+                  1.0
+                ],
+                "max_pair_linf": 0.973897
+              }
+            }
+          },
+          "sigma_zz": {
+            "peak_raw": 3665.9285857003906,
+            "peak_ratio_vs_hp025": 0.036291,
+            "layouts": {
+              "UG-U": {
+                "spatial_collision_rate": 0.333333,
+                "spatial_collisions": "150/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.0,
+                  0.187253
+                ],
+                "max_pair_linf": 0.187253
+              },
+              "BIO-H": {
+                "spatial_collision_rate": 0.293333,
+                "spatial_collisions": "132/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.001078,
+                  0.228614
+                ],
+                "max_pair_linf": 0.219835
+              },
+              "B1-Dopt": {
+                "spatial_collision_rate": 0.333333,
+                "spatial_collisions": "150/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.003117,
+                  0.177388
+                ],
+                "max_pair_linf": 0.161802
+              },
+              "CGR-TopoDesign": {
+                "spatial_collision_rate": 0.077778,
+                "spatial_collisions": "35/450",
+                "tpd_resolution_rate": 0.0,
+                "tpd_resolved": "0/24",
+                "readout_range": [
+                  0.0,
+                  0.372078
+                ],
+                "max_pair_linf": 0.33748
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "clamped_contraction_local_cert": {
+    "H_over_pitch": "1/2",
+    "fitted_lorentz_sigma": "1/5",
+    "mesh_margin_L_r": "1797/12500",
+    "summary": {
+      "UG-U": {
+        "total_pairs": 450,
+        "fem_actually_separated": 315,
+        "fem_separated_rate": 0.7,
+        "local_clamped_certified": 109,
+        "local_certified_rate_of_total": 0.242222,
+        "local_certified_rate_of_fem_sep": 0.346032,
+        "old_global_two_delta_eff": 1.3488,
+        "old_global_certified": 0,
+        "old_global_certified_rate": 0.0,
+        "clamped_zero_error_channel_fraction": 0.004444
+      },
+      "BIO-H": {
+        "total_pairs": 450,
+        "fem_actually_separated": 411,
+        "fem_separated_rate": 0.913333,
+        "local_clamped_certified": 134,
+        "local_certified_rate_of_total": 0.297778,
+        "local_certified_rate_of_fem_sep": 0.326034,
+        "old_global_two_delta_eff": 5.4504,
+        "old_global_certified": 0,
+        "old_global_certified_rate": 0.0,
+        "clamped_zero_error_channel_fraction": 0.026667
+      },
+      "B1-Dopt": {
+        "total_pairs": 450,
+        "fem_actually_separated": 435,
+        "fem_separated_rate": 0.966667,
+        "local_clamped_certified": 130,
+        "local_certified_rate_of_total": 0.288889,
+        "local_certified_rate_of_fem_sep": 0.298851,
+        "old_global_two_delta_eff": 3.6133,
+        "old_global_certified": 0,
+        "old_global_certified_rate": 0.0,
+        "clamped_zero_error_channel_fraction": 0.022222
+      },
+      "CGR-TopoDesign": {
+        "total_pairs": 450,
+        "fem_actually_separated": 439,
+        "fem_separated_rate": 0.975556,
+        "local_clamped_certified": 43,
+        "local_certified_rate_of_total": 0.095556,
+        "local_certified_rate_of_fem_sep": 0.09795,
+        "old_global_two_delta_eff": 9.8943,
+        "old_global_certified": 0,
+        "old_global_certified_rate": 0.0,
+        "clamped_zero_error_channel_fraction": 0.022222
+      }
+    },
+    "exact_rational_witnesses": [
+      {
+        "config": "CGR-TopoDesign",
+        "F": "1",
+        "pair_idx": [
+          0,
+          16
+        ],
+        "c_A": [
+          -0.8,
+          -0.8
+        ],
+        "c_B": [
+          0.4,
+          -0.4
+        ],
+        "s_ana_A": [
+          "181/6621",
+          "133/9802",
+          "257/3681",
+          "1/83",
+          "70/4401",
+          "1/3"
+        ],
+        "delta_s_A": [
+          "893/5000",
+          "797/5000",
+          "2251/10000",
+          "63/400",
+          "13/80",
+          "389/2500"
+        ],
+        "s_ana_B": [
+          "1055/1228",
+          "56/963",
+          "333/7411",
+          "1/19",
+          "48/1697",
+          "1/59"
+        ],
+        "delta_s_B": [
+          "4879/10000",
+          "281/1250",
+          "513/2500",
+          "2037/10000",
+          "1791/10000",
+          "409/2500"
+        ],
+        "y_fem_A": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "208/1111"
+        ],
+        "y_fem_B": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "exact_band_gap": "7391175539/21342793500",
+        "exact_band_gap_float": 0.346308
+      },
+      {
+        "config": "CGR-TopoDesign",
+        "F": "1",
+        "pair_idx": [
+          0,
+          18
+        ],
+        "c_A": [
+          -0.8,
+          -0.8
+        ],
+        "c_B": [
+          0.4,
+          0.4
+        ],
+        "s_ana_A": [
+          "181/6621",
+          "133/9802",
+          "257/3681",
+          "1/83",
+          "70/4401",
+          "1/3"
+        ],
+        "delta_s_A": [
+          "893/5000",
+          "797/5000",
+          "2251/10000",
+          "63/400",
+          "13/80",
+          "389/2500"
+        ],
+        "s_ana_B": [
+          "141/2356",
+          "8067/8081",
+          "329/9183",
+          "1/59",
+          "479/4791",
+          "1/99"
+        ],
+        "delta_s_B": [
+          "2269/10000",
+          "3071/5000",
+          "377/2000",
+          "409/2500",
+          "1233/5000",
+          "1551/10000"
+        ],
+        "y_fem_A": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "208/1111"
+        ],
+        "y_fem_B": [
+          "0",
+          "5552/9035",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "exact_band_gap": "371000169429/1509939900625",
+        "exact_band_gap_float": 0.245705
+      },
+      {
+        "config": "CGR-TopoDesign",
+        "F": "3",
+        "pair_idx": [
+          0,
+          18
+        ],
+        "c_A": [
+          -0.8,
+          -0.8
+        ],
+        "c_B": [
+          0.4,
+          0.4
+        ],
+        "s_ana_A": [
+          "755/9206",
+          "203/4987",
+          "2087/9964",
+          "3/83",
+          "443/9284",
+          "1"
+        ],
+        "delta_s_A": [
+          "1071/2000",
+          "4779/10000",
+          "27/40",
+          "2361/5000",
+          "609/1250",
+          "583/1250"
+        ],
+        "s_ana_B": [
+          "1355/7547",
+          "27082/9043",
+          "533/4959",
+          "3/59",
+          "479/1597",
+          "1/33"
+        ],
+        "delta_s_B": [
+          "1701/2500",
+          "2303/1250",
+          "5653/10000",
+          "981/2000",
+          "1849/2500",
+          "93/200"
+        ],
+        "y_fem_A": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "624/1111"
+        ],
+        "y_fem_B": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "exact_band_gap": "1205806017/3042070000",
+        "exact_band_gap_float": 0.396377
+      },
+      {
+        "config": "CGR-TopoDesign",
+        "F": "3",
+        "pair_idx": [
+          1,
+          18
+        ],
+        "c_A": [
+          -0.8,
+          -0.4
+        ],
+        "c_B": [
+          0.4,
+          0.4
+        ],
+        "s_ana_A": [
+          "927/9997",
+          "460/8219",
+          "2506/4303",
+          "3/91",
+          "727/9256",
+          "3/11"
+        ],
+        "delta_s_A": [
+          "2789/5000",
+          "2487/5000",
+          "7061/10000",
+          "2341/5000",
+          "527/1000",
+          "959/1250"
+        ],
+        "s_ana_B": [
+          "1355/7547",
+          "27082/9043",
+          "533/4959",
+          "3/59",
+          "479/1597",
+          "1/33"
+        ],
+        "delta_s_B": [
+          "1701/2500",
+          "2303/1250",
+          "5653/10000",
+          "981/2000",
+          "1849/2500",
+          "93/200"
+        ],
+        "y_fem_A": [
+          "0",
+          "0",
+          "5959/9469",
+          "0",
+          "0",
+          "0"
+        ],
+        "y_fem_B": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "exact_band_gap": "892208637/2506795000",
+        "exact_band_gap_float": 0.355916
+      },
+      {
+        "config": "CGR-TopoDesign",
+        "F": "5",
+        "pair_idx": [
+          0,
+          19
+        ],
+        "c_A": [
+          -0.8,
+          -0.8
+        ],
+        "c_B": [
+          0.4,
+          0.8
+        ],
+        "s_ana_A": [
+          "1117/8172",
+          "619/9124",
+          "1381/3956",
+          "5/83",
+          "552/6941",
+          "5/3"
+        ],
+        "delta_s_A": [
+          "2231/2500",
+          "1991/2500",
+          "11249/10000",
+          "1967/2500",
+          "4059/5000",
+          "7773/10000"
+        ],
+        "s_ana_B": [
+          "1019/7435",
+          "6537/6412",
+          "177/1513",
+          "5/91",
+          "1187/2214",
+          "5/131"
+        ],
+        "delta_s_B": [
+          "9021/10000",
+          "3203/2500",
+          "8583/10000",
+          "7803/10000",
+          "12829/10000",
+          "7603/10000"
+        ],
+        "y_fem_A": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1040/1111"
+        ],
+        "y_fem_B": [
+          "0",
+          "5245/9856",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "exact_band_gap": "194810487564/3949376652125",
+        "exact_band_gap_float": 0.049327
+      },
+      {
+        "config": "CGR-TopoDesign",
+        "F": "5",
+        "pair_idx": [
+          0,
+          23
+        ],
+        "c_A": [
+          -0.8,
+          -0.8
+        ],
+        "c_B": [
+          0.8,
+          0.4
+        ],
+        "s_ana_A": [
+          "1117/8172",
+          "619/9124",
+          "1381/3956",
+          "5/83",
+          "552/6941",
+          "5/3"
+        ],
+        "delta_s_A": [
+          "2231/2500",
+          "1991/2500",
+          "11249/10000",
+          "1967/2500",
+          "4059/5000",
+          "7773/10000"
+        ],
+        "s_ana_B": [
+          "802/3579",
+          "7153/6962",
+          "517/5130",
+          "5/51",
+          "545/2731",
+          "5/131"
+        ],
+        "delta_s_B": [
+          "4973/5000",
+          "12821/10000",
+          "2101/2500",
+          "4187/5000",
+          "989/1000",
+          "7603/10000"
+        ],
+        "y_fem_A": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1040/1111"
+        ],
+        "y_fem_B": [
+          "0",
+          "3695/6838",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "exact_band_gap": "194810487564/3949376652125",
+        "exact_band_gap_float": 0.049327
+      }
+    ]
+  },
+  "exact_verified": false
+}

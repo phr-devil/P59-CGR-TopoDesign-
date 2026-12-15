@@ -1,0 +1,14 @@
+=== P59 v4.2 Run14 Pure-Stdlib Exact Rational Audit ===
+[PASS] Uniform CGR-16-v4        | sum_T=16 | d_min_sq=0.23863 | opt_nfe_max=79991<=80000 | mono_cp=True | Cert=0.7301 | TPD(1.0)=0.8556
+[PASS] Uniform Direct-Maximin   | sum_T=16 | d_min_sq=0.09694 | opt_nfe_max=79991<=80000 | mono_cp=True | Cert=0.7567 | TPD(1.0)=0.6944
+[PASS] Uniform Sat-Aware-Dopt   | sum_T=16 | d_min_sq=0.24760 | opt_nfe_max=80000<=80000 | mono_cp=True | Cert=0.6974 | TPD(1.0)=0.8000
+[PASS] Uniform Robust-Eopt      | sum_T=16 | d_min_sq=0.12580 | opt_nfe_max=80000<=80000 | mono_cp=True | Cert=0.6410 | TPD(1.0)=0.8833
+[PASS] Uniform Grid+Opt-T       | sum_T=16 | d_min_sq=0.44444 | opt_nfe_max=79991<=80000 | mono_cp=True | Cert=0.7737 | TPD(1.0)=0.6333
+[PASS] Uniform Opt-X+Uniform-T  | sum_T=16 | d_min_sq=0.28487 | opt_nfe_max=60848<=80000 | mono_cp=True | Cert=0.6752 | TPD(1.0)=0.8889
+[PASS] Uniform Diff-Evolution   | sum_T=16 | d_min_sq=0.06899 | opt_nfe_max=79991<=80000 | mono_cp=True | Cert=0.6844 | TPD(1.0)=0.7889
+[PASS] Hot-2x2 Grid+Uniform-T            | opt_nfe_max=    0<=80000 | rho=0.35 | HotMargin=+0.1371 | HotTPD(0.5/1.0)=0.4333/0.6667 | Cert=0.6850
+[PASS] Hot-2x2 Grid+Opt-T                | opt_nfe_max=79964<=80000 | rho=0.35 | HotMargin=+0.2382 | HotTPD(0.5/1.0)=0.5467/0.6533 | Cert=0.7267
+[PASS] Hot-2x2 Opt-X+Uniform-T           | opt_nfe_max=79964<=80000 | rho=0.35 | HotMargin=+0.1369 | HotTPD(0.5/1.0)=0.4000/0.6667 | Cert=0.6845
+[PASS] Hot-2x2 Opt-X+Opt-T (CGR-16-v4.2) | opt_nfe_max=79964<=80000 | rho=0.69 | HotMargin=+0.2420 | HotTPD(0.5/1.0)=0.5067/0.6533 | Cert=0.7361
+[PASS] Gain-noise excess-margin witness: d_g>=2=True, UG-16 e_(1)=-0.040000 <= 0, CGR-16-v4 e_(1)=0.229918 > 0 (e_(2)=0.229918, e_(3)=0.176763)
+OVERALL: ALL PASS

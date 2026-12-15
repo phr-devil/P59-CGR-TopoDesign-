@@ -1,0 +1,16 @@
+======================================================================================
+P59 v4.1 (Run13) — verify_run13.py Exact Rational Audit (O(N) Full Tree, Zero Truncation)
+======================================================================================
+[PASS] CGR-16-v3  | sum(T)=16, min_d2=0.0647>=0.0625 | 3-state=1.000000 | TPD_exact(0.5/1.0)=3/4/7/9
+[PASS] CGR-16-v4  | sum(T)=16, min_d2=0.0655>=0.0625 | 3-state=1.000000 | TPD_exact(0.5/1.0)=31/36/23/36
+[PASS] CGR-16-v4  Full BnB Replay | leaves=4754 (OUT=128, SEP=1387, COL=6, UNRES=3233), splits=4718, ord_vol6=256==256, unord_vol6=144==144, O(N)_full_tree_disjoint=True
+[PASS] CGR-36-v3  | sum(T)=36, min_d2=0.0648>=0.0625 | 3-state=1.000000 | TPD_exact(0.5/1.0)=2/3/1
+[PASS] CGR-36-v4  | sum(T)=36, min_d2=0.0653>=0.0625 | 3-state=1.000000 | TPD_exact(0.5/1.0)=2/3/35/36
+[PASS] CGR-36-v4  Full BnB Replay | leaves=4218 (OUT=128, SEP=1271, COL=4, UNRES=2815), splits=4182, ord_vol6=256==256, unord_vol6=144==144, O(N)_full_tree_disjoint=True
+[PASS] Joint Witness J16   (d_(1)) | CGR-16-v3=0.00000<=0.04 (FAIL) -> CGR-16-v4=0.48101>0.04 (RESOLVED)
+[PASS] Joint Witness J36   (d_(1)) | CGR-36-v3=0.01852<=0.04 (FAIL) -> CGR-36-v4=0.13935>0.04 (RESOLVED)
+[PASS] Joint Witness J36-F (d_(2)) | CGR-36-v3=0.03131<=0.04 (FAIL) -> CGR-36-v4=0.15764>0.04 (RESOLVED)
+
+OVERALL RUN13 AUDIT : ALL PASS (EXACT FULL-TREE VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+======================================================================================

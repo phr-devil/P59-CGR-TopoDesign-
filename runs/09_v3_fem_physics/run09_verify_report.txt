@@ -1,0 +1,11 @@
+================================================================================
+P59 v3.0 (Run09) — verify_run09.py Exact Rational Audit (stdlib Fraction only)
+================================================================================
+[PASS] Mesh convergence (Coarse/Medium/Fine) | all bal < 1e-10, all clipped readouts & diffs in [0, 1]
+[PASS] Clipped FEM Hertzian W1 & W2 | all channel readouts & linf in [0, 1]
+[PASS] 5-level unified-ref sweep (uz, eps_zz, sigma_zz) | 5/5 bal < 1e-10, all in [0, 1]
+[PASS] Clamped-contraction exact rational witnesses: 6/6 PASS (enclosure & band_gap > 1/25 => fem_gap >= band_gap)
+
+OVERALL RUN09 AUDIT : ALL PASS (EXACT VERIFIED)
+Third-party modules : none (pure Python stdlib fractions.Fraction)
+================================================================================

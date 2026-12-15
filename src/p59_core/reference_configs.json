@@ -1,0 +1,173 @@
+{
+  "description": "Extracted exact rational N=6 reference tactile array configurations (UG-U, BIO-H, B1-Dopt, CGR-TopoDesign) for Run09 and Run15 3D FEM audits.",
+  "configs": {
+    "UG-U": {
+      "name": "UG-U",
+      "geometry": "UG-6",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "BIO-H": {
+      "name": "BIO-H",
+      "geometry": "BIO-6",
+      "threshold_mode": "H",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4/5",
+          "0"
+        ],
+        [
+          "2/5",
+          "4/5"
+        ],
+        [
+          "-2/5",
+          "4/5"
+        ],
+        [
+          "-4/5",
+          "0"
+        ],
+        [
+          "0",
+          "-4/5"
+        ]
+      ],
+      "thresholds": [
+        "4/5",
+        "2",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "B1-Dopt": {
+      "name": "B1-Dopt",
+      "geometry": "B1-Dopt",
+      "threshold_mode": "U",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "41/84",
+          "108/557"
+        ],
+        [
+          "-59/776",
+          "-79/152"
+        ],
+        [
+          "241/585",
+          "-169/519"
+        ],
+        [
+          "72/947",
+          "79/152"
+        ],
+        [
+          "-241/585",
+          "183/562"
+        ],
+        [
+          "-41/84",
+          "-108/557"
+        ]
+      ],
+      "thresholds": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "budget": "6",
+      "provisional": false
+    },
+    "CGR-TopoDesign": {
+      "name": "CGR-TopoDesign",
+      "geometry": "CGR-TopoDesign",
+      "threshold_mode": "H-CGR",
+      "n_sensors": 6,
+      "coords": [
+        [
+          "205/641",
+          "-335/862"
+        ],
+        [
+          "397/976",
+          "183/452"
+        ],
+        [
+          "-471/971",
+          "-14/99"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-49/321",
+          "45/71"
+        ],
+        [
+          "-1",
+          "-1"
+        ]
+      ],
+      "thresholds": [
+        "21/44",
+        "61/71",
+        "22/45",
+        "35/19",
+        "24/49",
+        "241183307/130879980"
+      ],
+      "budget": "6",
+      "provisional": false
+    }
+  }
+}

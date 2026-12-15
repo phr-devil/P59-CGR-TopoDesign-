@@ -1,0 +1,203 @@
+{
+  "project": "P59 — CGR-TopoDesign: Physical Saturation Limits, Joint (F, c) Interval BnB Certification & Matched-NFE-Cap Tactile Co-Design",
+  "manuscript_id": "P59",
+  "repository_url": "https://github.com/phr-devil/P59-CGR-TopoDesign-.git",
+  "version": "v4.2",
+  "entrypoints": {
+    "readme": "README.md",
+    "agents_guide": "AGENTS.md",
+    "manifest": "manifest.json",
+    "unified_verifier": "verify_all.py",
+    "docs": {
+      "ai_writing_prompt": "docs/00_AI_WRITING_PROMPT.md",
+      "paper_outline_and_figures": "docs/01_PAPER_OUTLINE_AND_FIGURES.md",
+      "theory_and_boundaries": "docs/02_THEORY_AND_BOUNDARIES.md",
+      "verified_data_master": "docs/03_VERIFIED_DATA_MASTER.md",
+      "collaboration_checkpoints": "docs/04_COLLABORATION_CHECKPOINTS.md",
+      "algorithms_and_plotting_map": "docs/05_ALGORITHMS_AND_PLOTTING_MAP.md"
+    }
+  },
+  "theory": {
+    "authoritative_contract": "theory/THEORY_FREEZE_v4.2.md",
+    "consolidated_proofs_and_boundaries": "docs/02_THEORY_AND_BOUNDARIES.md"
+  },
+  "algorithms": {
+    "p59_core": {
+      "forward_model": "src/p59_core/forward_model.py",
+      "fault_metrics": "src/p59_core/fault_metrics.py",
+      "bnb_certifier": "src/p59_core/bnb_certifier.py",
+      "nfe_tracker": "src/p59_core/nfe_tracker.py",
+      "reference_configs": "src/p59_core/reference_configs.json",
+      "unit_tests": "tests/test_p59_core.py"
+    },
+    "fem_and_support_library": {
+      "schemas": "src/schemas.py",
+      "fem_3d_elastic_kernel": "src/elastic_kernel.py",
+      "baselines_helpers": "src/baselines.py"
+    },
+    "core_studies": {
+      "run13_joint_fc_alm_and_bnb": "runs/13_v4_joint_fc_cert/study_run13.py",
+      "run14_equal_nfe_hotspot_and_gain_noise": "runs/14_v4_fair_baselines_and_noise/study_run14.py",
+      "run15_fem_5metric_hertz_and_regime": "runs/15_v4_fem_audit_and_hertz/study_run15.py"
+    },
+    "supporting_studies": {
+      "run09_fem_multiphysics_sweep": "runs/09_v3_fem_physics/study_run09.py",
+      "run10_min_spacing_and_fixed_load_bnb": "runs/10_v3_continuous_bnb/study_run10.py",
+      "run11_deprioritized_emergence_ablation": "runs/11_v3_emergence_ablation/study_run11.py"
+    }
+  },
+  "plotting_scripts": {
+    "v4_main_figures": {
+      "script": "runs/15_v4_fem_audit_and_hertz/export_v4_assets.py",
+      "outputs_dir": "artifacts/figures_v4",
+      "figures": {
+        "fig1_v4": {
+          "files": [
+            "artifacts/figures_v4/fig1_v4_joint_fc_bnb_three_state.pdf",
+            "artifacts/figures_v4/fig1_v4_joint_fc_bnb_three_state.png"
+          ],
+          "function": "plot_fig1_joint_bnb",
+          "inputs": [
+            "runs/13_v4_joint_fc_cert/run13_results.json",
+            "runs/13_v4_joint_fc_cert/run13_verify_report.txt"
+          ]
+        },
+        "fig2_v4": {
+          "files": [
+            "artifacts/figures_v4/fig2_v4_equal_nfe_and_gain_noise.pdf",
+            "artifacts/figures_v4/fig2_v4_equal_nfe_and_gain_noise.png"
+          ],
+          "function": "plot_fig2_equal_nfe",
+          "inputs": [
+            "runs/14_v4_fair_baselines_and_noise/run14_results.json"
+          ]
+        },
+        "fig3_v4": {
+          "files": [
+            "artifacts/figures_v4/fig3_v4_fem_5metric_hertz_regime.pdf",
+            "artifacts/figures_v4/fig3_v4_fem_5metric_hertz_regime.png"
+          ],
+          "function": "plot_fig3_fem_regime",
+          "inputs": [
+            "runs/15_v4_fem_audit_and_hertz/run15_results.json"
+          ]
+        }
+      }
+    },
+    "supporting_figures": {
+      "outputs_dir": "artifacts/figures_v3",
+      "figures": {
+        "fig2_v3": [
+          "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.pdf",
+          "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.png"
+        ],
+        "fig3_v3": [
+          "artifacts/figures_v3/fig3_v3_bnb_continuous_cert.pdf",
+          "artifacts/figures_v3/fig3_v3_bnb_continuous_cert.png"
+        ],
+        "fig4_v3": [
+          "artifacts/figures_v3/fig4_v3_emergence_deprioritized.pdf",
+          "artifacts/figures_v3/fig4_v3_emergence_deprioritized.png"
+        ]
+      }
+    }
+  },
+  "results": {
+    "frozen_manifest": "artifacts/FREEZE_MANIFEST_v4.2.json",
+    "json_outputs": {
+      "run09": "runs/09_v3_fem_physics/run09_results.json",
+      "run10": "runs/10_v3_continuous_bnb/run10_results.json",
+      "run11": "runs/11_v3_emergence_ablation/run11_results.json",
+      "run13": "runs/13_v4_joint_fc_cert/run13_results.json",
+      "run14": "runs/14_v4_fair_baselines_and_noise/run14_results.json",
+      "run15": "runs/15_v4_fem_audit_and_hertz/run15_results.json"
+    }
+  },
+  "replication": {
+    "tier1_zero_dep_cmd": "python verify_all.py",
+    "unit_tests_cmd": "python -m unittest discover -s tests -v",
+    "verifier_scripts": [
+      "runs/09_v3_fem_physics/verify_run09.py",
+      "runs/10_v3_continuous_bnb/verify_run10.py",
+      "runs/11_v3_emergence_ablation/verify_run11.py",
+      "runs/13_v4_joint_fc_cert/verify_run13.py",
+      "runs/14_v4_fair_baselines_and_noise/verify_run14.py",
+      "runs/15_v4_fem_audit_and_hertz/verify_run15.py"
+    ],
+    "tier2_requirements": "requirements.txt",
+    "license": "LICENSE"
+  },
+  "claim_evidence_index": [
+    {
+      "claim_id": "C1_joint_fc_full_tree_bnb_and_witness_resolution",
+      "summary": "6D joint (F, c) in [1, 5] x [-1, 1]^2 with homotopy+ALM, superpose-then-clip TPD, and O(N) zero-truncation full-tree replay (ordered vol 256==256, unordered 144==144; 4,754 leaves for CGR-16-v4, 4,218 for CGR-36-v4) resolves joint witnesses J16 (0.000->0.481), J36 (0.019->0.139), and J36-F d_(2) (0.031->0.158), lifting CGR-16-v4 CertifiedSepRate from 58.0% to 70.3% (ColLeaf 1.9%->0.1%; CGR-36-v4 0.0%) and cutting d_(3) from 30.1%->5.7% (N=16) and 3.1%->0.5% (N=36).",
+      "theorem": "THEORY_FREEZE_v4.2.md Theorems 2 & 3",
+      "code": [
+        "src/p59_core/bnb_certifier.py",
+        "src/p59_core/fault_metrics.py",
+        "runs/13_v4_joint_fc_cert/study_run13.py",
+        "runs/13_v4_joint_fc_cert/verify_run13.py"
+      ],
+      "run_id": "Run13",
+      "json_source": "runs/13_v4_joint_fc_cert/run13_results.json",
+      "figures": ["artifacts/figures_v4/fig1_v4_joint_fc_bnb_three_state.png"]
+    },
+    {
+      "claim_id": "C2_primary_vs_secondary_levers_pareto_and_hotspot_2x2",
+      "summary": "Under matched NFE budget cap opt_nfe <= 80,000 (5 seeds, common checkpoints 10k-80k) on uniform joint (F, c), Grid+Opt-T (77.37%+-0.32%, 0.00% ColLeaf) and Direct-Maximin (75.67%+-0.79%) lead CGR-16-v4 (73.01%+-0.92%) on CertifiedSepRate while Opt-X+Uniform-T lags sharply (67.52%); conversely, CGR-16-v4 expands the uniform Pareto frontier on superpose-then-clip TPD(1.0) (85.56% vs 63.33% for Grid+Opt-T, +22.2 pp). In the 2x2 Off-Center-Hotspot paired factorial (5 shared seeds), Opt-X+Opt-T (CGR-16-v4.2) exhibits clear layout adaptation (rho_hot=0.69 vs 0.35), modest gains in HotMargin (+0.2420 vs +0.2382) and Cert (73.61% vs 72.67%), while tying Grid+Opt-T on HotTPD(1.0) (65.33%). Gain-noise excess-margin witness verifies CGR-16-v4 e_(1)=+0.2299 vs UG-16 e_(1)=-0.0400.",
+      "theorem": "THEORY_FREEZE_v4.2.md Theorem 5",
+      "code": [
+        "src/p59_core/nfe_tracker.py",
+        "runs/14_v4_fair_baselines_and_noise/study_run14.py",
+        "runs/14_v4_fair_baselines_and_noise/verify_run14.py",
+        "runs/11_v3_emergence_ablation/study_run11.py"
+      ],
+      "run_id": "Run14 + Run11",
+      "json_source": "runs/14_v4_fair_baselines_and_noise/run14_results.json",
+      "figures": [
+        "artifacts/figures_v4/fig2_v4_equal_nfe_and_gain_noise.png",
+        "artifacts/figures_v3/fig4_v3_emergence_deprioritized.png"
+      ]
+    },
+    {
+      "claim_id": "C3_small_strain_5level_fem_hertz64_and_channel_correlation",
+      "summary": "Small-strain 3D FEM (F_ref/E=5e-7 m^2, max |eps_zz|=0.0279 <= 0.05; normalized kernel scaling invariance max_diff=1.998e-15) converges monotonically across 5 Hex1 meshes (8x8x2 to 28x28x7, 729 to 20,184 DOFs; L4->L5 change 0.38% u_z, 1.92% eps_zz, 7.55% local sigma_zz, sensor-node RMS 0.0063; identical confusion CGR 23.68% < UG-U 53.07% on L3-L5). Per-channel 1/T_i vs clamped interval width correlates strongly (CGR 6ch r=0.8990 p=0.0148, pooled 24ch r=0.6733 p=0.0003; statistical association, not standalone causal proof).",
+      "theorem": "THEORY_FREEZE_v4.2.md Theorem 4",
+      "code": [
+        "runs/15_v4_fem_audit_and_hertz/study_run15.py",
+        "runs/15_v4_fem_audit_and_hertz/verify_run15.py",
+        "runs/09_v3_fem_physics/study_run09.py"
+      ],
+      "run_id": "Run15 + Run09",
+      "json_source": "runs/15_v4_fem_audit_and_hertz/run15_results.json",
+      "figures": [
+        "artifacts/figures_v4/fig3_v4_fem_5metric_hertz_regime.png",
+        "artifacts/figures_v3/fig2_v3_fem_multiphysics_convergence.png"
+      ]
+    },
+    {
+      "claim_id": "C4_manufacturable_dmin_and_fixed_load_bnb_support",
+      "summary": "With hard d_min=0.25 and r_sens=0.05, CGR-16-v3 and CGR-36-v3 achieve 0.00% fixed-load continuous quadtree BnB uncertified rate (h_min=1/128, exact vol4=17/2) and 0 collisions on 1,412,040 dense-grid pairs.",
+      "theorem": "THEORY_FREEZE_v4.2.md Theorem 1",
+      "code": [
+        "runs/10_v3_continuous_bnb/study_run10.py",
+        "runs/10_v3_continuous_bnb/verify_run10.py"
+      ],
+      "run_id": "Run10",
+      "json_source": "runs/10_v3_continuous_bnb/run10_results.json",
+      "figures": ["artifacts/figures_v3/fig3_v3_bnb_continuous_cert.png"]
+    }
+  ],
+  "external_dependencies": {
+    "tier1_verification": "Python 3.10+ standard library only (zero third-party packages)",
+    "tier2_recomputation": ["numpy>=1.24.0", "scipy>=1.10.0", "scikit-fem>=9.0.0", "matplotlib>=3.7.0"]
+  },
+  "known_gaps_and_boundaries": [
+    "Purely theoretical and computational study (P0-04): sum T_i = N is a normalized mathematical resource constraint, not a validated hardware power/cost law; physical multi-threshold hardware calibration is future experimental work.",
+    "6D joint (F, c) BnB fractions are covering-leaf volume statistics over covered_task_intersecting_leaf_volume (ordered symmetric vol 256, unordered 144; P1-01): CertifiedSepRate is an identifiable lower bound, 1 - CertifiedSepRate is an uncertified upper bound (uncertified != separated; P1-05), and Collision-Witnessed Leaf Fraction is NOT a lower bound on true collision measure.",
+    "Run14 comparisons operate under a matched NFE budget cap (opt_nfe <= 80,000; P1-02), not equal wall-clock compute; CGR vs Grid+Opt-T represents a Pareto trade-off rather than universal dominance (P1-03).",
+    "In the 2x2 Hotspot factorial at matched 80k NFE cap, hotspot clustering is layout adaptation (rho_hot 0.69 vs 0.35) while HotTPD(1.0) ties at 65.33%; Opt-X's strongest verified empirical benefit is uniform-task Pareto expansion (+22.2 pp TPD at F=1.0).",
+    "Per-channel 1/T_i vs interval width correlations (r_24=0.6733, r_CGR=0.8990; P1-04) quantify statistical association, not standalone causal proof.",
+    "Quasi-static small-strain 3D linear isotropic elasticity (max |eps_zz|=0.0279 <= 0.05, nu=0.45, a_reg=0.30); localized bottom sigma_zz still shows 7.55% L4->L5 change while u_z (0.38%), eps_zz (1.92%), and sensor-node RMS (0.63%) converge < 2%. No viscoelastic hysteresis or tangential shear slip."
+  ]
+}

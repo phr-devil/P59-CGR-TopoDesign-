@@ -1,0 +1,634 @@
+{
+  "run_id": "Run15_v42_small_strain_fem_5mesh_hertz_and_corr",
+  "timestamp_utc": "2026-12-15T13:58:52.704742+00:00",
+  "small_strain_calibration": {
+    "F_ref_N": 0.05,
+    "E_Pa": 100000.0,
+    "nu": 0.45,
+    "F_ref_over_E_m2": 5e-07,
+    "finest_global_max_abs_eps_zz": 0.027912695799975393,
+    "small_strain_threshold": 0.05,
+    "normalized_kernel_scaling_invariance_max_diff": 1.9984014443252818e-15
+  },
+  "mesh_convergence_5levels": {
+    "L1_8x8x2": {
+      "mesh_shape": [
+        8,
+        8,
+        2
+      ],
+      "n_dofs": 729,
+      "solver": "scipy.sparse.linalg.splu (direct)",
+      "max_rel_residual": 1.4871054950531488e-15,
+      "solve_time_s": 0.398,
+      "max_displacement_uz_m": 4.7527582167841604e-05,
+      "max_strain_eps_zz": 0.00950551643356833,
+      "global_max_abs_eps_zz": 0.012095374799205515,
+      "max_stress_sigma_zz_Pa": 2623.1806464566334,
+      "rel_diff_vs_finest_pct": {
+        "uz": 47.1282,
+        "eps_zz": 47.2516,
+        "sigma_zz": 38.9176
+      },
+      "adjacent_rel_change_pct": null,
+      "sensor_node_response_max_err_vs_finest": {
+        "UG-U": 0.042925,
+        "BIO-H": 0.19766,
+        "B1-Dopt": 0.24623,
+        "CGR-TopoDesign": 0.228949
+      },
+      "sensor_node_response_rms_err_vs_finest": {
+        "UG-U": 0.015827,
+        "BIO-H": 0.048765,
+        "B1-Dopt": 0.053834,
+        "CGR-TopoDesign": 0.039907
+      },
+      "perception_confusion_rate": {
+        "UG-U": 0.407895,
+        "BIO-H": 0.187135,
+        "B1-Dopt": 0.229532,
+        "CGR-TopoDesign": 0.135965
+      },
+      "tpd_F10_rate": {
+        "UG-U": 0.4,
+        "BIO-H": 1.0,
+        "B1-Dopt": 0.6,
+        "CGR-TopoDesign": 0.833333
+      },
+      "local_clamped_proof_rate": {
+        "UG-U": 0.19152,
+        "BIO-H": 0.057018,
+        "B1-Dopt": 0.032164,
+        "CGR-TopoDesign": 0.124269
+      }
+    },
+    "L2_12x12x3": {
+      "mesh_shape": [
+        12,
+        12,
+        3
+      ],
+      "n_dofs": 2028,
+      "solver": "scipy.sparse.linalg.splu (direct)",
+      "max_rel_residual": 4.663320746598616e-15,
+      "solve_time_s": 3.035,
+      "max_displacement_uz_m": 6.8883455844948e-05,
+      "max_strain_eps_zz": 0.014322770369033296,
+      "global_max_abs_eps_zz": 0.0181114049651519,
+      "max_stress_sigma_zz_Pa": 2752.905734454404,
+      "rel_diff_vs_finest_pct": {
+        "uz": 23.371,
+        "eps_zz": 20.5195,
+        "sigma_zz": 45.7875
+      },
+      "adjacent_rel_change_pct": {
+        "uz": 31.0029,
+        "eps_zz": 33.6335,
+        "sigma_zz": 4.7123
+      },
+      "sensor_node_response_max_err_vs_finest": {
+        "UG-U": 0.05933,
+        "BIO-H": 0.181267,
+        "B1-Dopt": 0.093586,
+        "CGR-TopoDesign": 0.119493
+      },
+      "sensor_node_response_rms_err_vs_finest": {
+        "UG-U": 0.019533,
+        "BIO-H": 0.032453,
+        "B1-Dopt": 0.022311,
+        "CGR-TopoDesign": 0.021928
+      },
+      "perception_confusion_rate": {
+        "UG-U": 0.407895,
+        "BIO-H": 0.187135,
+        "B1-Dopt": 0.176901,
+        "CGR-TopoDesign": 0.171053
+      },
+      "tpd_F10_rate": {
+        "UG-U": 0.4,
+        "BIO-H": 1.0,
+        "B1-Dopt": 0.6,
+        "CGR-TopoDesign": 0.8
+      },
+      "local_clamped_proof_rate": {
+        "UG-U": 0.19152,
+        "BIO-H": 0.020468,
+        "B1-Dopt": 0.005848,
+        "CGR-TopoDesign": 0.116959
+      }
+    },
+    "L3_16x16x4": {
+      "mesh_shape": [
+        16,
+        16,
+        4
+      ],
+      "n_dofs": 4335,
+      "solver": "scipy.sparse.linalg.splu (direct)",
+      "max_rel_residual": 3.649755714864576e-15,
+      "solve_time_s": 8.23,
+      "max_displacement_uz_m": 8.037558865015289e-05,
+      "max_strain_eps_zz": 0.017277899979087602,
+      "global_max_abs_eps_zz": 0.02296104419808461,
+      "max_stress_sigma_zz_Pa": 2573.0998069823513,
+      "rel_diff_vs_finest_pct": {
+        "uz": 10.5866,
+        "eps_zz": 4.1208,
+        "sigma_zz": 36.2654
+      },
+      "adjacent_rel_change_pct": {
+        "uz": 14.298,
+        "eps_zz": 17.1035,
+        "sigma_zz": 6.9879
+      },
+      "sensor_node_response_max_err_vs_finest": {
+        "UG-U": 0.016831,
+        "BIO-H": 0.037381,
+        "B1-Dopt": 0.112256,
+        "CGR-TopoDesign": 0.090752
+      },
+      "sensor_node_response_rms_err_vs_finest": {
+        "UG-U": 0.00587,
+        "BIO-H": 0.007133,
+        "B1-Dopt": 0.017636,
+        "CGR-TopoDesign": 0.013842
+      },
+      "perception_confusion_rate": {
+        "UG-U": 0.530702,
+        "BIO-H": 0.22807,
+        "B1-Dopt": 0.438596,
+        "CGR-TopoDesign": 0.236842
+      },
+      "tpd_F10_rate": {
+        "UG-U": 0.4,
+        "BIO-H": 0.966667,
+        "B1-Dopt": 0.6,
+        "CGR-TopoDesign": 0.8
+      },
+      "local_clamped_proof_rate": {
+        "UG-U": 0.19152,
+        "BIO-H": 0.005848,
+        "B1-Dopt": 0.017544,
+        "CGR-TopoDesign": 0.118421
+      }
+    },
+    "L4_24x24x6": {
+      "mesh_shape": [
+        24,
+        24,
+        6
+      ],
+      "n_dofs": 13125,
+      "solver": "scipy.sparse.linalg.cg (Jacobi diag precond, rtol=1e-9)",
+      "max_rel_residual": 9.733604930951262e-10,
+      "solve_time_s": 40.266,
+      "max_displacement_uz_m": 9.023571737677176e-05,
+      "max_strain_eps_zz": 0.017673936446576985,
+      "global_max_abs_eps_zz": 0.027835419362363216,
+      "max_stress_sigma_zz_Pa": 2030.8848751945445,
+      "rel_diff_vs_finest_pct": {
+        "uz": 0.3822,
+        "eps_zz": 1.923,
+        "sigma_zz": 7.5509
+      },
+      "adjacent_rel_change_pct": {
+        "uz": 10.9271,
+        "eps_zz": 2.2408,
+        "sigma_zz": 26.6985
+      },
+      "sensor_node_response_max_err_vs_finest": {
+        "UG-U": 0.002471,
+        "BIO-H": 0.045829,
+        "B1-Dopt": 0.088635,
+        "CGR-TopoDesign": 0.048946
+      },
+      "sensor_node_response_rms_err_vs_finest": {
+        "UG-U": 0.000781,
+        "BIO-H": 0.010561,
+        "B1-Dopt": 0.011926,
+        "CGR-TopoDesign": 0.006284
+      },
+      "perception_confusion_rate": {
+        "UG-U": 0.530702,
+        "BIO-H": 0.245614,
+        "B1-Dopt": 0.461988,
+        "CGR-TopoDesign": 0.236842
+      },
+      "tpd_F10_rate": {
+        "UG-U": 0.4,
+        "BIO-H": 0.933333,
+        "B1-Dopt": 0.6,
+        "CGR-TopoDesign": 0.8
+      },
+      "local_clamped_proof_rate": {
+        "UG-U": 0.19152,
+        "BIO-H": 0.008772,
+        "B1-Dopt": 0.017544,
+        "CGR-TopoDesign": 0.118421
+      }
+    },
+    "L5_28x28x7": {
+      "mesh_shape": [
+        28,
+        28,
+        7
+      ],
+      "n_dofs": 20184,
+      "solver": "scipy.sparse.linalg.cg (Jacobi diag precond, rtol=1e-9)",
+      "max_rel_residual": 9.874857390348816e-10,
+      "solve_time_s": 57.187,
+      "max_displacement_uz_m": 8.989213529316163e-05,
+      "max_strain_eps_zz": 0.018020479271557095,
+      "global_max_abs_eps_zz": 0.027912695799975393,
+      "max_stress_sigma_zz_Pa": 1888.30033276161,
+      "rel_diff_vs_finest_pct": {
+        "uz": 0.0,
+        "eps_zz": 0.0,
+        "sigma_zz": 0.0
+      },
+      "adjacent_rel_change_pct": {
+        "uz": 0.3822,
+        "eps_zz": 1.923,
+        "sigma_zz": 7.5509
+      },
+      "sensor_node_response_max_err_vs_finest": {
+        "UG-U": 0.0,
+        "BIO-H": 0.0,
+        "B1-Dopt": 0.0,
+        "CGR-TopoDesign": 0.0
+      },
+      "sensor_node_response_rms_err_vs_finest": {
+        "UG-U": 0.0,
+        "BIO-H": 0.0,
+        "B1-Dopt": 0.0,
+        "CGR-TopoDesign": 0.0
+      },
+      "perception_confusion_rate": {
+        "UG-U": 0.530702,
+        "BIO-H": 0.245614,
+        "B1-Dopt": 0.48538,
+        "CGR-TopoDesign": 0.236842
+      },
+      "tpd_F10_rate": {
+        "UG-U": 0.4,
+        "BIO-H": 1.0,
+        "B1-Dopt": 0.6,
+        "CGR-TopoDesign": 0.8
+      },
+      "local_clamped_proof_rate": {
+        "UG-U": 0.19152,
+        "BIO-H": 0.005848,
+        "B1-Dopt": 0.008772,
+        "CGR-TopoDesign": 0.116959
+      }
+    }
+  },
+  "hertz_64pt_vs_9pt_audit": {
+    "1/5": {
+      "UG-U": {
+        "max_kernel_abs_err": 2e-05,
+        "rms_kernel_err": 1e-05,
+        "max_separation_margin_impact": 3.9e-05
+      },
+      "BIO-H": {
+        "max_kernel_abs_err": 2.2e-05,
+        "rms_kernel_err": 1e-05,
+        "max_separation_margin_impact": 5.9e-05
+      },
+      "B1-Dopt": {
+        "max_kernel_abs_err": 2.2e-05,
+        "rms_kernel_err": 1.1e-05,
+        "max_separation_margin_impact": 3.8e-05
+      },
+      "CGR-TopoDesign": {
+        "max_kernel_abs_err": 2.2e-05,
+        "rms_kernel_err": 1e-05,
+        "max_separation_margin_impact": 4.1e-05
+      }
+    },
+    "2/5": {
+      "UG-U": {
+        "max_kernel_abs_err": 0.000288,
+        "rms_kernel_err": 0.000135,
+        "max_separation_margin_impact": 0.00057
+      },
+      "BIO-H": {
+        "max_kernel_abs_err": 0.000304,
+        "rms_kernel_err": 0.000137,
+        "max_separation_margin_impact": 0.000901
+      },
+      "B1-Dopt": {
+        "max_kernel_abs_err": 0.000304,
+        "rms_kernel_err": 0.000152,
+        "max_separation_margin_impact": 0.000585
+      },
+      "CGR-TopoDesign": {
+        "max_kernel_abs_err": 0.000307,
+        "rms_kernel_err": 0.000141,
+        "max_separation_margin_impact": 0.000655
+      }
+    },
+    "3/5": {
+      "UG-U": {
+        "max_kernel_abs_err": 0.001244,
+        "rms_kernel_err": 0.00057,
+        "max_separation_margin_impact": 0.002474
+      },
+      "BIO-H": {
+        "max_kernel_abs_err": 0.001244,
+        "rms_kernel_err": 0.000588,
+        "max_separation_margin_impact": 0.004195
+      },
+      "B1-Dopt": {
+        "max_kernel_abs_err": 0.001263,
+        "rms_kernel_err": 0.000632,
+        "max_separation_margin_impact": 0.002801
+      },
+      "CGR-TopoDesign": {
+        "max_kernel_abs_err": 0.001246,
+        "rms_kernel_err": 0.000594,
+        "max_separation_margin_impact": 0.003049
+      }
+    }
+  },
+  "clamped_contraction_regime_audit": {
+    "UG-U": {
+      "local_clamped_proof_rate": 0.19152,
+      "deep_saturation_frac": 0.026667,
+      "dead_zone_frac": 0.0,
+      "linear_transition_frac": 0.973333,
+      "mean_clamped_interval_width": 0.827674,
+      "fem_actual_confusion_rate": 0.530702
+    },
+    "BIO-H": {
+      "local_clamped_proof_rate": 0.005848,
+      "deep_saturation_frac": 0.028889,
+      "dead_zone_frac": 0.0,
+      "linear_transition_frac": 0.971111,
+      "mean_clamped_interval_width": 0.875499,
+      "fem_actual_confusion_rate": 0.245614
+    },
+    "B1-Dopt": {
+      "local_clamped_proof_rate": 0.008772,
+      "deep_saturation_frac": 0.017778,
+      "dead_zone_frac": 0.0,
+      "linear_transition_frac": 0.982222,
+      "mean_clamped_interval_width": 0.905296,
+      "fem_actual_confusion_rate": 0.48538
+    },
+    "CGR-TopoDesign": {
+      "local_clamped_proof_rate": 0.116959,
+      "deep_saturation_frac": 0.028889,
+      "dead_zone_frac": 0.0,
+      "linear_transition_frac": 0.971111,
+      "mean_clamped_interval_width": 0.832546,
+      "fem_actual_confusion_rate": 0.236842
+    }
+  },
+  "per_channel_audit": {
+    "UG-U": [
+      {
+        "channel": 0,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.316412,
+        "mean_clamped_interval_width": 0.807875,
+        "pair_cert_contribution_rate": 0.039474
+      },
+      {
+        "channel": 1,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.402588,
+        "mean_clamped_interval_width": 0.867274,
+        "pair_cert_contribution_rate": 0.02924
+      },
+      {
+        "channel": 2,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.316412,
+        "mean_clamped_interval_width": 0.807875,
+        "pair_cert_contribution_rate": 0.039474
+      },
+      {
+        "channel": 3,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.316412,
+        "mean_clamped_interval_width": 0.807875,
+        "pair_cert_contribution_rate": 0.039474
+      },
+      {
+        "channel": 4,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.402588,
+        "mean_clamped_interval_width": 0.867274,
+        "pair_cert_contribution_rate": 0.02924
+      },
+      {
+        "channel": 5,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.316412,
+        "mean_clamped_interval_width": 0.807875,
+        "pair_cert_contribution_rate": 0.039474
+      }
+    ],
+    "BIO-H": [
+      {
+        "channel": 0,
+        "T_i": 0.8,
+        "inv_T_i": 1.25,
+        "mean_local_kernel_err": 0.51781,
+        "mean_clamped_interval_width": 0.951312,
+        "pair_cert_contribution_rate": 0.005848
+      },
+      {
+        "channel": 1,
+        "T_i": 2.0,
+        "inv_T_i": 0.5,
+        "mean_local_kernel_err": 0.459864,
+        "mean_clamped_interval_width": 0.743137,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 2,
+        "T_i": 0.8,
+        "inv_T_i": 1.25,
+        "mean_local_kernel_err": 0.446276,
+        "mean_clamped_interval_width": 0.882261,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 3,
+        "T_i": 0.8,
+        "inv_T_i": 1.25,
+        "mean_local_kernel_err": 0.446276,
+        "mean_clamped_interval_width": 0.882261,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 4,
+        "T_i": 0.8,
+        "inv_T_i": 1.25,
+        "mean_local_kernel_err": 0.459864,
+        "mean_clamped_interval_width": 0.897011,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 5,
+        "T_i": 0.8,
+        "inv_T_i": 1.25,
+        "mean_local_kernel_err": 0.459864,
+        "mean_clamped_interval_width": 0.897011,
+        "pair_cert_contribution_rate": 0.0
+      }
+    ],
+    "B1-Dopt": [
+      {
+        "channel": 0,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.506005,
+        "mean_clamped_interval_width": 0.902523,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 1,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.499294,
+        "mean_clamped_interval_width": 0.911337,
+        "pair_cert_contribution_rate": 0.004386
+      },
+      {
+        "channel": 2,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.505633,
+        "mean_clamped_interval_width": 0.902027,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 3,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.499294,
+        "mean_clamped_interval_width": 0.911337,
+        "pair_cert_contribution_rate": 0.004386
+      },
+      {
+        "channel": 4,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.505633,
+        "mean_clamped_interval_width": 0.902027,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 5,
+        "T_i": 1.0,
+        "inv_T_i": 1.0,
+        "mean_local_kernel_err": 0.506005,
+        "mean_clamped_interval_width": 0.902523,
+        "pair_cert_contribution_rate": 0.0
+      }
+    ],
+    "CGR-TopoDesign": [
+      {
+        "channel": 0,
+        "T_i": 0.477273,
+        "inv_T_i": 2.095238,
+        "mean_local_kernel_err": 0.507463,
+        "mean_clamped_interval_width": 0.922374,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 1,
+        "T_i": 0.859155,
+        "inv_T_i": 1.163934,
+        "mean_local_kernel_err": 0.496759,
+        "mean_clamped_interval_width": 0.916989,
+        "pair_cert_contribution_rate": 0.001462
+      },
+      {
+        "channel": 2,
+        "T_i": 0.488889,
+        "inv_T_i": 2.045455,
+        "mean_local_kernel_err": 0.507091,
+        "mean_clamped_interval_width": 0.944446,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 3,
+        "T_i": 1.842105,
+        "inv_T_i": 0.542857,
+        "mean_local_kernel_err": 0.316412,
+        "mean_clamped_interval_width": 0.646031,
+        "pair_cert_contribution_rate": 0.059942
+      },
+      {
+        "channel": 4,
+        "T_i": 0.489796,
+        "inv_T_i": 2.041667,
+        "mean_local_kernel_err": 0.486088,
+        "mean_clamped_interval_width": 0.919518,
+        "pair_cert_contribution_rate": 0.0
+      },
+      {
+        "channel": 5,
+        "T_i": 1.842782,
+        "inv_T_i": 0.542658,
+        "mean_local_kernel_err": 0.316412,
+        "mean_clamped_interval_width": 0.645916,
+        "pair_cert_contribution_rate": 0.059942
+      }
+    ]
+  },
+  "channel_correlations": {
+    "CGR_TopoDesign_6ch": {
+      "inv_T_vs_interval_width": {
+        "pearson_r": 0.899,
+        "pearson_p": 0.0148,
+        "spearman_rho": 0.9429,
+        "spearman_p": 0.0048
+      },
+      "inv_T_vs_cert_contribution": {
+        "pearson_r": -0.8953,
+        "pearson_p": 0.0159,
+        "spearman_rho": -0.9258,
+        "spearman_p": 0.008
+      },
+      "interval_width_vs_cert_contribution": {
+        "pearson_r": -0.9981,
+        "pearson_p": 0.0,
+        "spearman_rho": -0.9258,
+        "spearman_p": 0.008
+      }
+    },
+    "All_4_Layouts_Pooled_24ch": {
+      "inv_T_vs_interval_width": {
+        "pearson_r": 0.6733,
+        "pearson_p": 0.0003,
+        "spearman_rho": 0.692,
+        "spearman_p": 0.0002
+      },
+      "inv_T_vs_cert_contribution": {
+        "pearson_r": -0.5007,
+        "pearson_p": 0.0127,
+        "spearman_rho": -0.5382,
+        "spearman_p": 0.0067
+      },
+      "interval_width_vs_cert_contribution": {
+        "pearson_r": -0.8146,
+        "pearson_p": 0.0,
+        "spearman_rho": -0.5594,
+        "spearman_p": 0.0045
+      }
+    },
+    "note": "Quantitative correlations quantify association across channels; correlation does not constitute a standalone causal proof."
+  },
+  "elapsed_s": 112.2
+}

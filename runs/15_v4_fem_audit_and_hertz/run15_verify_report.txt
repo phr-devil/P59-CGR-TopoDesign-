@@ -1,0 +1,14 @@
+=== P59 v4.2 Run15 Pure-Stdlib Audit (P0-01, P0-02, P1-04) ===
+[PASS] Small-strain linear elasticity: finest max |eps_zz| = 0.02791 <= 0.05
+[PASS] Normalized kernel scaling invariance: max_diff = 1.998e-15 < 1e-12
+[PASS] FEM L1_8x8x2   | DOFs=  729 | max|eps|=0.0121 | rel_vs_L5(uz/eps/sig)=47.13%/47.25%/38.92% | CGR_rms=0.0399 | CGR_conf=0.1360 < UG-U=0.4079
+[PASS] FEM L2_12x12x3 | DOFs= 2028 | max|eps|=0.0181 | rel_vs_L5(uz/eps/sig)=23.37%/20.52%/45.79% | CGR_rms=0.0219 | CGR_conf=0.1711 < UG-U=0.4079
+[PASS] FEM L3_16x16x4 | DOFs= 4335 | max|eps|=0.0230 | rel_vs_L5(uz/eps/sig)=10.59%/4.12%/36.27% | CGR_rms=0.0138 | CGR_conf=0.2368 < UG-U=0.5307
+[PASS] FEM L4_24x24x6 | DOFs=13125 | max|eps|=0.0278 | rel_vs_L5(uz/eps/sig)=0.38%/1.92%/7.55% | CGR_rms=0.0063 | CGR_conf=0.2368 < UG-U=0.5307
+[PASS] FEM L5_28x28x7 | DOFs=20184 | max|eps|=0.0279 | rel_vs_L5(uz/eps/sig)=0.00%/0.00%/0.00% | CGR_rms=0.0000 | CGR_conf=0.2368 < UG-U=0.5307
+[PASS] Monotonic 5-level convergence & L4->L5 threshold: L4->L5 adj_change(uz/eps/sig)=0.38%/1.92%/7.55%, L4 sensor-node RMS vs L5=0.0063 (< 0.02)
+[PASS] Hertz 64pt vs 9pt (tested a=1/5) | CGR max_K_err=2.2e-05, margin_impact=4.1e-05
+[PASS] Hertz 64pt vs 9pt (tested a=2/5) | CGR max_K_err=0.000307, margin_impact=0.000655
+[PASS] Hertz 64pt vs 9pt (tested a=3/5) | CGR max_K_err=0.001246, margin_impact=0.003049
+[PASS] Per-channel correlation (1/T_i vs interval_width): Pooled(24ch) r=0.6733 (p=0.0003), rho=0.692; CGR(6ch) r=0.899 (p=0.0148), rho=0.9429
+OVERALL: ALL PASS
